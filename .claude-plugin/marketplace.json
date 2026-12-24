@@ -1,0 +1,14 @@
+{
+  "name": "bhasha",
+  "owner": {
+    "name": "bhasha-story-writer contributors"
+  },
+  "plugins": [
+    {
+      "name": "bhasha-story-writer",
+      "source": "./",
+      "description": "Natural story and video scripts in Indian and world languages"
+    }
+  ],
+  "description": "Natural story and video scripts in Indian and world languages"
+}

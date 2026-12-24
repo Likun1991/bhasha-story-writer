@@ -1,0 +1,36 @@
+{
+ "code": "en",
+ "name": "English",
+ "own_name": "English",
+ "script": "Latin",
+ "range": [
+  "0041",
+  "024F"
+ ],
+ "wpm": 150,
+ "wpm_from": "estimate: measure your own narrator",
+ "voxcpm2": true,
+ "data": {
+  "kaikki": "",
+  "tatoeba": "eng",
+  "wikis": []
+ },
+ "levels": {},
+ "bookish": {
+  "commenced": "started",
+  "thereafter": "then",
+  "upon": "when, on",
+  "however": "but",
+  "extremely": "very, so",
+  "purchase": "buy",
+  "therefore": "so"
+ },
+ "voice": {},
+ "status": "not checked",
+ "checked_by": [],
+ "version": "0.1",
+ "endings": [
+  "'s",
+  "s"
+ ]
+}

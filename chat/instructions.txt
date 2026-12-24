@@ -9,6 +9,7 @@ Every time:
 
 Rules:
 - Use a proverb only from the chapter's table, or with a source you can name. Never invent one.
+- If the chapter says "FIRST DRAFT", write "DRAFT: a native speaker must correct this" above the script, and never call it finished.
 - If the chapter says "not checked by a native speaker", say that a native speaker must read the script before it is published.
 - Old tales are free to retell in new words. Never copy modern books, films or other channels.
 - If a language has no chapter, say so and call your text a draft.

@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def norm(s): return re.sub('[\u064b-\u0652\u200c\u200d]', '', unicodedata.normalize('NFC', s))      # Urdu vowel marks are optional
-def words(t): return [w.rstrip('-') for w in re.findall(r"[^\W\d_](?:(?![।॥])[\w\u0670\u0900-\u0DFF'\-])*", norm(t).replace('’', "'"))]
+def words(t): return [w.rstrip('-') for w in re.findall(r"[^\W\d_](?:(?![।॥\uABEB])[\w\u0670\u0900-\u0DFF\uABC0-\uABFF'\-])*", norm(t).replace('’', "'"))]
 
 
 def known(db, w, endings=()):
@@ -23,10 +23,11 @@ def known(db, w, endings=()):
 
 def check(code, text, seconds=None):
     L = json.loads((ROOT / 'languages' / code / 'language.json').read_text(encoding='utf-8')); text = norm(text); W = words(text); out = []
-    pauses = text.count('…') * .5 + text.count('...') * .5 + len(re.findall(r'[।۔.!?؟]', text.replace('...', ''))) * .3; t = len(W) / L['wpm'] * 60 + pauses * .3
+    pauses = text.count('…') * .5 + text.count('...') * .5 + len(re.findall(r'[।۔᱾꯫.!?؟]', text.replace('...', ''))) * .3; t = len(W) / L['wpm'] * 60 + pauses * .3
+    if L['status'] == 'draft': out.append('FIRST DRAFT LANGUAGE: do not publish before a native speaker has corrected the script')
     out.append(f'{len(W)} words, about {t:.0f} seconds ({L["wpm_from"]})')
     if seconds and t > seconds: out.append(f'TOO LONG for {seconds} seconds: cut about {round((t - seconds) / 60 * L["wpm"])} words')
-    for s in re.split(r'[।۔.!?؟…\n]+', text):
+    for s in re.split(r'[।۔᱾꯫.!?؟…\n]+', text):
         n = len(words(s))
         if n > 22: out.append(f'LONG SENTENCE ({n} words): {s.strip()[:70]}…')
     lo, hi = (int(x, 16) for x in L['range']); bad = sorted({w for w in W if any(unicodedata.category(c)[0] == 'L' and not lo <= ord(c) <= hi for c in w)})
@@ -42,6 +43,7 @@ def check(code, text, seconds=None):
     d = ROOT / 'data' / f'{code}.sqlite'
     if d.exists():
         db = sqlite3.connect(d); un = [w for w in dict.fromkeys(W) if not known(db, w, L.get('endings', ()))]; out.append(f'free data knows {len(set(W)) - len(un)} of {len(set(W))} different words' + (f'; look at: {", ".join(un)}' if un else ''))
+    elif not any(L['data'].get(k) for k in ('kaikki', 'tatoeba', 'wikis')): out.append('(there is no free word data for this language: no tool can check the words)')
     else: out.append(f'(run  python tools/get_data.py {code}  to check words against a free dictionary)')
     return out
 

@@ -1,0 +1,45 @@
+{
+ "code": "brx",
+ "name": "Bodo",
+ "own_name": "बर'",
+ "script": "Devanagari",
+ "range": [
+  "0900",
+  "097F"
+ ],
+ "wpm": 120,
+ "wpm_from": "estimate: measure your own narrator",
+ "voxcpm2": false,
+ "data": {
+  "kaikki": "",
+  "tatoeba": "",
+  "wikis": []
+ },
+ "levels": {},
+ "bookish": {
+  "जल": "दै",
+  "पानी": "दै",
+  "लेकिन": "नाथाय",
+  "किन्तु": "नाथाय"
+ },
+ "voice": {},
+ "status": "draft",
+ "checked_by": [],
+ "version": "0.4",
+ "endings": [
+  "आ",
+  "खौ",
+  "आव",
+  "नि",
+  "जों",
+  "फोर",
+  "फोरा",
+  "नो",
+  "बो",
+  "ल'",
+  "या",
+  "थिं",
+  "यो",
+  "ा"
+ ]
+}

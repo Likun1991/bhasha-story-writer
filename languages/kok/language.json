@@ -1,0 +1,68 @@
+{
+ "code": "kok",
+ "name": "Konkani",
+ "own_name": "कोंकणी",
+ "script": "Devanagari",
+ "range": [
+  "0900",
+  "097F"
+ ],
+ "wpm": 120,
+ "wpm_from": "estimate: measure your own narrator",
+ "voxcpm2": false,
+ "data": {
+  "kaikki": "Konkani",
+  "tatoeba": "gom",
+  "wikis": [
+   "gomwiki",
+   "gomwiktionary"
+  ]
+ },
+ "levels": {
+  "low": [
+   "तूं",
+   "तुका",
+   "तुजें",
+   "तुजो"
+  ],
+  "high": [
+   "तुमी",
+   "तुमकां",
+   "तुमचें",
+   "तुमचो"
+  ]
+ },
+ "bookish": {
+  "जल": "उदक",
+  "पाणी": "उदक",
+  "परंतु": "पूण",
+  "किंतु": "पूण",
+  "अत्यंत": "खूब",
+  "आणि": "आनी",
+  "नाही": "ना"
+ },
+ "voice": {},
+ "status": "not checked",
+ "checked_by": [],
+ "version": "0.4",
+ "endings": [
+  "ाक",
+  "ान",
+  "ांनी",
+  "ाचेर",
+  "ांचेर",
+  "ांत",
+  "ांतलें",
+  "ांक",
+  "ची",
+  "चो",
+  "चें",
+  "च",
+  "ूय",
+  "य",
+  "न",
+  "क",
+  "ेर",
+  "ांतुय"
+ ]
+}

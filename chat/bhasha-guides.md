@@ -2,7 +2,7 @@
 
 Made by tools/build_chat_files.py. Do not edit here: change the files in languages/.
 
-Languages: Hindi (hi), English (en), Assamese (as), Bengali (bn), Bhojpuri (bho), Gujarati (gu), Kannada (kn), Maithili (mai), Malayalam (ml), Marathi (mr), Nepali (ne), Odia (or), Punjabi (pa), Tamil (ta), Telugu (te), Urdu (ur)
+Languages: Hindi (hi), English (en), Assamese (as), Bengali (bn), Bhojpuri (bho), Bodo (brx), Dogri (doi), Gujarati (gu), Kannada (kn), Kashmiri (ks), Konkani (kok), Maithili (mai), Malayalam (ml), Manipuri (mni), Marathi (mr), Nepali (ne), Odia (or), Punjabi (pa), Sanskrit (sa), Santali (sat), Sindhi (sd), Tamil (ta), Telugu (te), Urdu (ur)
 
 ## Story rules for every language
 
@@ -485,6 +485,176 @@ Not tested yet. VoxCPM2 does not list Bhojpuri. A Hindi voice can read it and is
 
 त याद रखिहऽ: खाली जुगत मत सीखऽ, सोचल सीखऽ।
 
+## Bodo (बर')
+
+**Status: FIRST DRAFT, not checked by a native speaker yet.** Do not publish a script made from this guide until a Bodo speaker has corrected it. There is no free Bodo dictionary or Wikipedia to check with, only a test wiki, short story descriptions and two old books. Variety: Bodo of the Kokrajhar side. Script: Devanagari.
+
+### 1. Sound like a person, not a book
+
+Bodo is not related to Hindi or Assamese. Never translate word by word.
+
+| English | Bodo |
+|---|---|
+| water | दै |
+| stone | अन्थाइ |
+| crow | दावखा |
+| river | दैमा |
+| friend | लोगो |
+| but | नाथाय |
+| after that | बेनि उनाव |
+| story | सल' |
+
+### 2. Respect: नों, नोंथां
+
+| | Use |
+|---|---|
+| नों | friends, children |
+| नोंथां (also नोंथाङ) | elders, strangers, viewers |
+
+He or she: बियो; with respect बिथां.
+
+### 3. Grammar mistakes to look for
+
+- **The verb is last** and does not change for I, you, he.
+- **-आ / -या marks the one who acts, -खौ the one it is done to:** दावखाया दैखौ लोंयो.
+- **-आव is "in", -नि "of", -जों "with", -बो "also".**
+- **Counting words come first:** मासे for one animal, सासे for one person, मोनसे for one thing: मासे दावखा, सासे हिनजावसा, मोनसे सल'.
+- **-दोंमोन was, -बाय has, -गासिनो दं is doing, -आ / -या / -आखै not.**
+- No genders of things.
+
+### 4. How stories begin
+
+सासे राजा दंमोन… ("there was a king") · सानसे… ("one day") · बेयो मासे दावखानि सल', जाय…
+
+J. D. Anderson wrote down tales from Bodo (Kachári) tellers in Darrang in 1895, in Bodo and in English: *A Collection of Kachári Folk-Tales and Rhymes*, free at Project Gutenberg. It has one with a deer, a jackal and a crow. The spelling is Roman and the speech is old, but it is the best model we found.
+
+### 5. Humour that works
+
+- Treat a thing like a person: दैहुखौ रायो, दैहुआ खोनाया.
+- The simpleton (आब्रा) who follows advice word for word is the favourite joke in Anderson's tales.
+- Doubled words: फिसा फिसा, लासै लासै.
+
+### 6. Proverbs (found in a source)
+
+We found none with a source we can name. Do not invent one; ask a Bodo speaker.
+
+| Proverb | Meaning | Source |
+|---|---|---|
+
+### 7. Endings
+
+- Old closing word: **जोबबाय!** ("It is finished!"). Anderson's tellers end their tales with it; he spells it "Zapbai!".
+- Moral in one short spoken line: "बेनिखायनो गोसोखां: …"
+- For the YouTube and Instagram line ask a speaker, or use the English buttons.
+
+### 8. Spelling for a narrator voice
+
+Not tested yet. VoxCPM2 does not list Bodo. Bodo has tones and a vowel that Hindi does not have (written ओ in many words), so a Hindi voice will sound wrong. Plan for a human narrator.
+
+### Bodo: sample story
+
+बेयो मासे दावखानि सल'। बियो मोनसे दैहुखौ फेजेनदोंमोन। खुगाजों नङा… अन्थाइजों!
+
+सानसे सानजौफुआव दावखाया जोबोद दै गांदोंमोन। अब्ला बियो मोनसे दैहु नुयो! बियो सिङाव नायो… दै दं, नाथाय गोबां गाहायाव। बिनि खुगाया दैखौ मोनाखै।
+
+बियो दैहुखौ नारो, दैहुआ लोरिया। बियो दैहुखौ रायो, दैहुआ खोनाया।
+
+बेनि उनाव बियो फिसा फिसा अन्थाइफोरखौ नुयो। बियो मोनसे अन्थाइ दैहुआव गारो… टप! दैया एसे गोजौआव गाखोयो। आरो मोनसे गारो… टप! टप, टप, टप… दैया गोजौआव सौहैयो! दावखाया मोजाङै दै लोंयो।
+
+गुबुन मासे दावखाया गासैखौबो नायगासिनो दंमोन। बियो बुङो, "ओहो! बेयोनो बुद्धि!" बियो दैमानि सेराव बिरलाङो, आरो अन्थाइ गारनो हमो।
+
+बियो दिनैबो बेयावनो दं… अन्थाइ गारगासिनो दं।
+
+बेनिखायनो गोसोखां: खालि बुद्धि नङा, सान्नोबो सोलों।
+
+जोबबाय!
+
+## Dogri (डोगरी)
+
+**Status: FIRST DRAFT, not checked by a native speaker yet.** Do not publish a script made from this guide until a Dogri speaker has corrected it. We found almost no free Dogri text to compare with: only a few short children's story descriptions and Unicode's word lists. Variety: Dogri of the Jammu side. Script: Devanagari.
+
+### 1. Sound like a person, not a book
+
+The usual danger is Hindi or Punjabi with a few Dogri words.
+
+| Hindi | Dogri, use this |
+|---|---|
+| को | गी |
+| और | ते |
+| नहीं | नेईं |
+| यह, वह | एह्, ओह् |
+| के साथ, से | कन्नै |
+| बहुत | मता, बड़ा |
+| सुंदर | शैल |
+| देखा | दिक्खेआ |
+| परिवार | टब्बर |
+
+Joining words: फ्ही, ते, पर, इन्ने च, बस.
+
+### 2. Respect: तूं, तुस
+
+| | come! | Use |
+|---|---|---|
+| तूं | आ | friends, children, mother, God |
+| तुस | आओ | elders, strangers, viewers |
+
+Respected people take plural verbs.
+
+### 3. Grammar mistakes to look for
+
+- **गी, not को or नूं:** कां गी त्रेह् लग्गी.
+- **नै with finished actions that have an object:** कां नै पानी पीता.
+- **ऐ, हा, ही:** is, was (he), was (she). Not है, था, थी.
+- **Going on now:** दिक्खा करदा ऐ, सुट्टा करदा ऐ.
+- **"Having done" is joined with -यै:** उड्डियै, करियै.
+- **ह् at the end** (एह्, ओह्, त्रेह्) shows a tone. Keep it.
+
+### 4. How stories begin
+
+इक राजा हा… · इक ग्रांऽ च… · एह् क्हानी ऐ उस कां दी, जिसनै…
+
+Not yet confirmed in a free old text.
+
+### 5. Humour that works
+
+- Treat a thing like a person: घड़े गी झिड़केआ, घड़े नै सुनेआ नेईं.
+- गै makes it stronger: पुज्जी गै नेईं, उत्थै गै ऐ.
+- Doubled words: निक्के-निक्के, तौले-तौले.
+
+### 6. Proverbs (found in a source)
+
+We found none with a source we can name. Do not invent one; ask a Dogri speaker.
+
+| Proverb | Meaning | Source |
+|---|---|---|
+
+### 7. Endings
+
+- We found no fixed old closing line in a source.
+- Moral in one short spoken line: "इसकरी चेता रक्खेओ: …"
+- YouTube: वीडियो गी लाइक करो, शेयर करो, ते चैनल गी सब्सक्राइब करो!
+- Instagram: फॉलो करो, ते एह् वीडियो अपने मित्तरै गी शेयर करो!
+
+### 8. Spelling for a narrator voice
+
+Not tested yet. VoxCPM2 does not list Dogri. Dogri has tones, like Punjabi: a Hindi voice will read घ, झ, ढ, ध, भ the Hindi way, and it will sound wrong.
+
+### Dogri: sample story
+
+एह् क्हानी ऐ उस कां दी, जिसनै इक घड़े गी हराई दित्ता। चुंझै कन्नै नेईं… गीटें कन्नै!
+
+गर्मियें दी दपैह्र ही। कां गी इन्नी त्रेह् लग्गी दी ही जे कां-कां बी नेईं निकला करदी ही। इन्ने च उसगी इक घड़ा लब्भा! उसनै तौले अंदर झांकेआ… पानी ते हा, पर इकदम थल्लै। चुंझ पुज्जी गै नेईं।
+
+उसनै घड़े गी धक्का दित्ता, घड़ा हिल्लेआ नेईं। उसनै घड़े गी झिड़केआ, घड़े नै सुनेआ नेईं।
+
+फ्ही उसदी नजर निक्के-निक्के गीटें पर पेई। उसनै इक गीटा सुट्टेआ… टप! पानी थोड़ा जेहा उप्पर आया। दूआ सुट्टेआ… टप! फ्ही त्रीया, फ्ही चौथा। टप, टप, टप… ते पानी उप्पर आई गेआ! कां नै इन्ना पानी पीता जे ढिड्ड गोल होई गेआ।
+
+एह् सब इक होर कां दिक्खा करदा हा। ओह् बोल्लेआ, "अच्छा! ते एह् ऐ तरकीब!" बस, ओह् उड्डियै नदी पर पुज्जा ते गीटे सुट्टन लगा।
+
+ओह् अज्ज बी उत्थै गै ऐ… गीटे सुट्टा करदा ऐ।
+
+इसकरी चेता रक्खेओ: सिर्फ तरकीब नेईं सिक्खो, सोचना बी सिक्खो।
+
 ## Gujarati (ગુજરાતી)
 
 **Status: not checked by a native speaker yet.** Variety: everyday spoken Gujarati, Ahmedabad side. Script: Gujarati. Kathiawadi speech is lovely for folk characters, but it needs a native writer.
@@ -665,6 +835,184 @@ Not tested yet. VoxCPM2 does not list Kannada. Things to listen for: ಳ, short 
 
 ಅದಕ್ಕೇ ನೆನಪಿಡಿ: ಬರೀ ಉಪಾಯ ಕಲಿತರೆ ಸಾಲದು, ಯೋಚನೆ ಮಾಡೋದನ್ನೂ ಕಲಿಯಬೇಕು.
 
+## Kashmiri (کٲشُر)
+
+**Status: FIRST DRAFT, not checked by a native speaker yet.** Do not publish a script made from this guide until a Kashmiri speaker has corrected it. Most of the story's words were found in real texts, but Kashmiri verbs are difficult and spelling differs from writer to writer. Variety: Srinagar speech. Script: Kashmiri in Arabic letters, written from right to left. Many Kashmiri Pandit families read Devanagari.
+
+### 1. Sound like a person, not a book
+
+The usual danger is Urdu.
+
+| Urdu | Kashmiri, use this |
+|---|---|
+| پانی | آب |
+| اور | تہٕ |
+| نہیں | نہٕ، چھُنہٕ |
+| بہت | واریاہ، سخت |
+| نیچے، اوپر | بۄن، ہیوٚر |
+| کہانی | دَلیٖل |
+| پھر | پَتہٕ |
+
+Joining words: پَتہٕ، ییٚلہِ، مگر، تہٕ.
+
+### 2. Respect: ژٕ، تۄہؠ
+
+| | Use |
+|---|---|
+| ژٕ | friends, children, God |
+| تۄہؠ | elders, strangers, viewers; the verb is plural: ہیٚچھِو، تھٲوِو |
+
+جناب، صٲب and مٲہرا make a line polite.
+
+### 3. Grammar mistakes to look for
+
+- **The verb comes second, not last:** سُہ چھُ کَنہِ ترٛاوان, not سُہ کَنہِ ترٛاوان چھُ. This is the biggest difference from Hindi and Urdu.
+- **چھُ (he), چھِ (they; she in some spellings چھےٚ), اوس / ٲس (was)** change with the subject.
+- **Finished actions with an object** use another form of "he": تٔمؠ وُچھ, not سُہ وُچھ. A crow: کاوَن.
+- **Changed form before an ending:** کاو → کاوَس, نۆٹ → نۆٹِس.
+- **The small marks change the word.** Do not leave them out: کَتھ, کٔتھ, کۄتھ are different words.
+
+### 4. How stories begin
+
+اَکھ اوس راجہٕ… · یہِ چھِ اَکِس کاوٕ سٕنٛز دَلیٖل، یٔمؠ…
+
+Not yet confirmed in a free old text. Kashmir has one of the oldest story collections in the world, Somadeva's Kathasaritsagara, free to retell.
+
+### 5. Humour that works
+
+- Treat a thing like a person: the crow scolds the pot, the pot does not listen.
+- Say it three times, change the third.
+- Sound words: ٹَپ, کاو کاو.
+
+### 6. Proverbs (found in a source)
+
+| Proverb | Meaning | Source |
+|---|---|---|
+| اَکھ تہٕ اَکھ گۆو کاہ | one and one make eleven: together we are strong | Kashmiri Wikipedia, کٲشِر پرٛاو |
+| نارٕ وِزی کرٛیوٗل کھنُن | digging a well when the fire is burning | Kashmiri Wikipedia, کٲشِر پرٛاو |
+| ژوٗنٹھ رٹان ژوٗنٹھ وٕچِھت رنٛگ | an apple takes its colour from the apple it sees | Kashmiri Wikipedia, کٲشِر پرٛاو |
+| ژھۆٹ نٔر تہٕ زیٖٹھ زَبان | a short arm and a long tongue | Kashmiri Wikipedia, کٲشِر پرٛاو |
+
+That page names Omkar N. Koul's *A Dictionary of Kashmiri Proverbs* as its best source. It is a modern book: use it to check, do not copy it.
+
+### 7. Endings
+
+- We found no fixed old closing line in a source.
+- Moral in one short spoken line: "یاد تھٲوِو: …"
+- For the YouTube and Instagram line ask a speaker, or use the English buttons.
+
+### 8. Spelling for a narrator voice
+
+Not tested yet. VoxCPM2 does not list Kashmiri, and no Hindi or Urdu voice has its vowels (ٲ، ٔ، ٕ، ۆ، ۄ) or the soft endings with ؠ. Plan for a human narrator.
+
+### Kashmiri: sample story
+
+یہِ چھِ اَکِس کاوٕ سٕنٛز دَلیٖل، یٔمؠ اَکھ نۆٹ ہٲرٲو۔ تونٛتہِ سٟتؠ نہٕ… کَنیَو سٟتؠ!
+
+گرمیُک دۄہ اوس۔ کاوَس ٲس سخت ترٛیش لٔجمٕژ۔ ییٚلہِ تٔمؠ اَکھ نۆٹ وُچھ! تٔمؠ وُچھ اَنٛدر… آب اوس، مگر واریاہ بۄن۔ تونٛتھ ووت نہٕ۔
+
+تٔمؠ دِیُت نۆٹِس دَکہٕ، نۆٹ ہیوٚل نہٕ۔ تٔمؠ کٔر نۆٹِس ڈانٹھ، نۆٹَن بوٗز نہٕ۔
+
+پَتہٕ وُچھ تٔمؠ لۄکچہِ لۄکچہِ کَنہِ۔ تٔمؠ ترٛاو اَکھ کٔنؠ… ٹَپ! آب آو رَژھا ہیوٚر۔ تٔمؠ ترٛاو بیٚیہِ اَکھ… ٹَپ! ٹَپ، ٹَپ، ٹَپ… تہٕ آب ووت ہیوٚر! کاوَن چوو یوٗت آب زِ یَڈ گَیہِ گول۔
+
+یہِ سورُے اوس بیٚیہِ اَکھ کاو وُچھان۔ تٔمؠ ووٚن، "اَچھا! یہِ چھُ طٔریٖقہٕ!" سُہ ووت دٔریاوَس پؠٹھ تہٕ لۆگ کَنہِ ترٛاونہِ۔
+
+سُہ چھُ اَز تہِ تَتی… کَنہِ چھُ ترٛاوان۔
+
+یاد تھٲوِو: صرف طٔریٖقہٕ مہٕ ہیٚچھِو، سوچُن تہِ ہیٚچھِو۔
+
+## Konkani (कोंकणी)
+
+**Status: not checked by a native speaker yet.** Variety: Goan Konkani. Script: Devanagari, the official one in Goa. Many people also write Konkani in Roman, Kannada or Malayalam letters, and Mangaluru Konkani differs: those need their own writers.
+
+### 1. Sound like a person, not a book
+
+The usual danger is Marathi. Many words look alike, but a Goan hears the difference at once.
+
+| Marathi or stiff | Konkani, use this |
+|---|---|
+| पाणी, जल | उदक |
+| आणि | आनी |
+| पण, परंतु | पूण |
+| नाही | ना (is not), न्हय (is not this one) |
+| आहे | आसा |
+| दगड | फातर |
+| खाली, वर | सकयल, वयर |
+| गोष्ट | काणी |
+
+Joining words: मागीर, इतल्यान, पूण, देखून, आनी.
+
+### 2. Respect: तूं, तुमी
+
+| | come! | Use |
+|---|---|---|
+| तूं | यो | friends, children, mother, God |
+| तुमी | येयात | elders, strangers, viewers |
+
+He, she: तो, ती; with respect ते, तीं or आपूण. Respected people take plural verbs.
+
+### 3. Grammar mistakes to look for
+
+- **Three genders:** कावळो आयलो, चोंच पावली, उदक आयलें. The verb and adjective follow.
+- **"By" ending with finished actions that have an object:** ताणें फातर उडयलो. The verb follows the object.
+- **Changed form before an ending:** कावळो → कावळ्याक, कळसो → कळशाक, फातर → फातरांनी.
+- **Feelings take -क:** कावळ्याक तान लागली.
+- **Not after the verb:** हाललो ना, पावली ना. In a command: शिकूं नाकात.
+
+### 4. How stories begin
+
+एक आशिल्लो राजा… · एका गांवांत… · ही काणी आसा त्या कावळ्याची, जाणें…
+
+A folk tale is called **लोककाणी**. Goan folk tales are written about, with their kinds, in Konkani Wikipedia (कोंकणी लोककाणयो, after Jayanti Naik's collection). We found no old tale text to confirm the first opening.
+
+### 5. Humour that works
+
+- Treat a thing like a person: कळशाक तापयलो, कळशान आयकलेंच ना.
+- A small -च makes it stronger: पावलीच ना, थंयच आसा.
+- Doubled words: ल्हान ल्हान, मातशें मातशें.
+- Sound words: टप, धप, काव काव.
+
+### 6. Proverbs (found in a source)
+
+In Konkani they are called म्हणी or ओपारी. The spelling is the one in the source.
+
+| Proverb | Meaning | Source |
+|---|---|---|
+| नाचुंक येना, आंगण वाकडें | cannot dance, blames the crooked yard | Konkani Wikipedia, कोंकणी म्हणी |
+| चार दिस मायेचे, चार दिस सुनेचे | four days for the mother-in-law, four for the daughter-in-law | Konkani Wikipedia, कोंकणी म्हणी |
+| हाथाचे कांकणाक हारसो कित्याक जाय? | who needs a mirror to see the bangle on the hand? | Konkani Wikipedia, कोंकणी म्हणी |
+| चकरी केल्यार बकरी मेळता | go round and round and you get the goat: hard work pays | Konkani Wikipedia, कोंकणी म्हणी |
+| कुमाराक मडकी धड ना | the potter has no whole pot at home | Konkani Wikipedia, कोंकणी म्हणी |
+| खाखेंत कोळसो, गावांत वळसो | the coal is under his arm and he searches the village | Konkani Wikipedia, कोंकणी म्हणी |
+| फेस्त करता गांव, प्रेसीदेंतीचे नाव | the village makes the feast, the president gets the name | Konkani Wikipedia, कोंकणी म्हणी |
+
+### 7. Endings
+
+- We found no fixed old closing line in a source. Do you know one from your home? Please tell us.
+- Moral in one short spoken line: "देखून याद दवरात: …"
+- YouTube: व्हिडियो लायक करात, शेअर करात, आनी चॅनल सबस्क्रायब करात!
+- Instagram: फॉलो करात, आनी हो व्हिडियो तुमच्या इश्टाक शेअर करात!
+
+### 8. Spelling for a narrator voice
+
+Not tested yet. VoxCPM2 does not list Konkani. A Marathi or Hindi voice misses the nasal vowels (आयलें, उदकांत) and the open and closed "o" and "e". Listen with a Goan speaker.
+
+### Konkani: sample story
+
+ही काणी आसा त्या कावळ्याची, जाणें एका कळशाक हारयलो. चोंचीन न्हय… फातरांनी!
+
+गिमाची दनपार आशिल्ली. कावळ्याक इतली तान लागिल्ली, की काव काव लेगीत करूंक जायनाशिल्लें. इतल्यान ताका एक कळसो दिसलो! ताणें रोखडोच भितर पळयलें… उदक आशिल्लें, पूण एकदम सकयल. चोंच पावलीच ना.
+
+ताणें कळशाक धुकलून पळयलो, कळसो हाललोच ना. ताणें कळशाक तापयलो, कळशान आयकलेंच ना.
+
+मागीर ताची नदर ल्हान ल्हान फातरांचेर पडली. ताणें एक फातर उडयलो… टप! उदक मातशें वयर आयलें. दुसरो उडयलो… टप! मागीर तिसरो, मागीर चवथो. टप, टप, टप… आनी उदक वयर पावलें! कावळो इतलें उदक पियेलो, की ताचें पोट वाटकुळें जालें.
+
+हें सगलें दुसरो एक कावळो पळयतालो. तो म्हणपाक लागलो, "अशें! ही आसा युक्ती!" तो उडून न्हंयचेर पावलो, आनी फातर उडोवपाक लागलो.
+
+तो आयज लेगीत थंयच आसा… फातर उडयता.
+
+देखून याद दवरात: फकत युक्ती शिकूं नाकात, विचार करपाक शिकात.
+
 ## Maithili (मैथिली)
 
 **Status: not checked by a native speaker yet, and less certain than the bigger languages.** There is no free Maithili dictionary to check against, only Maithili Wikipedia. Please let a Maithili speaker read every script. Variety: common Maithili of the Darbhanga and Madhubani side. Script: Devanagari (the old script is Tirhuta, 𑒞𑒱𑒩𑒯𑒳𑒞𑒰).
@@ -843,6 +1191,89 @@ Not tested yet. VoxCPM2 does not list Malayalam. Things to listen for: ഴ, the 
 അവൻ ഇപ്പോഴും അവിടെത്തന്നെയുണ്ട്… കല്ലിട്ടുകൊണ്ടിരിക്കുകയാണ്.
 
 അതുകൊണ്ട് ഓർക്കണം: സൂത്രം മാത്രം പഠിച്ചാൽ പോരാ, ചിന്തിക്കാൻ പഠിക്കണം.
+
+## Manipuri, Meitei (ꯃꯤꯇꯩꯂꯣꯟ)
+
+**Status: FIRST DRAFT, not checked by a native speaker yet.** Do not publish a script made from this guide until a Manipuri speaker has corrected it. Variety: Imphal speech. Script: Meetei Mayek. Older readers know the Bengali letters better, so the captions may need both.
+
+### 1. Sound like a person, not a book
+
+Manipuri is not related to Hindi or Bengali. Never translate word by word: build the sentence from its own endings.
+
+| English | Manipuri |
+|---|---|
+| water | ꯏꯁꯤꯡ |
+| stone | ꯅꯨꯡ |
+| pot | ꯆꯐꯨ |
+| crow | ꯀ꯭ꯋꯥꯛ |
+| river | ꯇꯨꯔꯦꯜ |
+| but | ꯑꯗꯨꯕꯨ |
+| after that | ꯑꯗꯨꯗꯒꯤ |
+| story, folk tale | ꯋꯥꯔꯤ, ꯐꯨꯡꯒꯥ ꯋꯥꯔꯤ |
+
+### 2. Respect: ꯅꯪ, ꯑꯗꯣꯝ
+
+| | Use |
+|---|---|
+| ꯅꯪ | friends, younger people, children |
+| ꯑꯗꯣꯝ | elders, strangers, viewers |
+
+**-ꯕꯤ-** inside a verb makes a request polite: ꯅꯤꯡꯁꯤꯡꯕꯤꯌꯨ ("please remember").
+
+### 3. Grammar mistakes to look for
+
+- **The verb is always last** and does not change for I, you, he.
+- **-ꯅ marks the one who does something:** ꯀ꯭ꯋꯥꯛꯅ ꯏꯁꯤꯡ ꯊꯛꯈꯤ.
+- **-ꯕꯨ marks the one it is done to, -ꯗ is "in, to", -ꯒꯤ is "of", -ꯁꯨ is "also".**
+- **Past -ꯈꯤ, going on -ꯔꯤ / -ꯂꯤ, not -ꯗꯦ / -ꯇꯦ.** The first letter of an ending changes with the sound before it.
+- **ꯑꯃ after the noun is "a, one":** ꯆꯐꯨ ꯑꯃ. More than one: -ꯁꯤꯡ.
+- No genders at all.
+
+### 4. How stories begin
+
+ꯃꯃꯥꯡꯉꯩꯗ… ("in old times") · ꯅꯤꯡꯊꯧ ꯑꯃ ꯂꯩꯔꯝꯃꯤ… ("there was a king") · ꯃꯁꯤ ꯀ꯭ꯋꯥꯛ ꯑꯃꯒꯤ ꯋꯥꯔꯤꯅꯤ…
+
+A folk tale is **ꯐꯨꯡꯒꯥ ꯋꯥꯔꯤ**, a tale told at the hearth. Manipuri Wikipedia has several, such as ꯂꯝꯒꯤ ꯀꯥꯡꯉꯥꯁꯤꯡ.
+
+### 5. Humour that works
+
+- Treat a thing like a person: ꯆꯐꯨꯕꯨ ꯆꯩꯈꯤ, ꯆꯐꯨꯅ ꯇꯥꯗꯦ.
+- Short lines that repeat, with one change at the end.
+
+### 6. Proverbs (found in a source)
+
+In Manipuri they are called ꯄꯥꯎꯔꯧ. The source gives only the words; the English meanings are our own reading and need a check.
+
+| Proverb | Meaning | Source |
+|---|---|---|
+| ꯈꯨꯕꯥꯛ ꯅꯥꯝꯃꯇ ꯈꯨꯕ ꯃꯈꯣꯜ ꯊꯣꯛꯇꯦ | one palm alone makes no clap | Manipuri Wikipedia, ꯃꯤꯇꯩ ꯂꯣꯟꯒꯤ ꯄꯥꯎꯔꯧ |
+| ꯋꯥꯇꯣꯟꯅ ꯋꯥꯡꯂꯒ ꯀ꯭ꯋꯥꯛꯅ ꯐꯝꯗꯦꯛꯏ | when the bamboo top grows too high, a crow sits on it and breaks it | Manipuri Wikipedia, ꯃꯤꯇꯩ ꯂꯣꯟꯒꯤ ꯄꯥꯎꯔꯧ |
+
+### 7. Endings
+
+- We found no fixed old closing line in a source.
+- Moral in one short spoken line: "ꯃꯔꯝ ꯑꯗꯨꯅ ꯅꯤꯡꯁꯤꯡꯕꯤꯌꯨ: …"
+- For the YouTube and Instagram line ask a speaker, or use the English buttons.
+
+### 8. Spelling for a narrator voice
+
+Not tested yet. VoxCPM2 does not list Manipuri. It is a tone language, and most voices cannot read Meetei Mayek at all. Plan for a human narrator.
+
+### Manipuri: sample story
+
+ꯃꯁꯤ ꯀ꯭ꯋꯥꯛ ꯑꯃꯒꯤ ꯋꯥꯔꯤꯅꯤ꯫ ꯃꯍꯥꯛꯅ ꯆꯐꯨ ꯑꯃꯕꯨ ꯃꯥꯏꯊꯤꯕ ꯄꯤꯈꯤ꯫ ꯃꯆꯤꯟꯅ ꯅꯠꯇꯦ… ꯅꯨꯡꯅ!
+
+ꯅꯨꯡꯁꯥꯒꯤ ꯅꯨꯃꯤꯠ ꯑꯃꯅꯤ꯫ ꯀ꯭ꯋꯥꯛ ꯑꯁꯤ ꯌꯥꯝꯅ ꯈꯧꯔꯥꯡꯈꯤ꯫ ꯃꯇꯝ ꯑꯗꯨꯗ ꯃꯍꯥꯛꯅ ꯆꯐꯨ ꯑꯃ ꯎꯈꯤ! ꯃꯍꯥꯛꯅ ꯃꯅꯨꯡꯗ ꯌꯦꯡꯈꯤ… ꯏꯁꯤꯡ ꯂꯩ, ꯑꯗꯨꯕꯨ ꯌꯥꯝꯅ ꯃꯈꯥꯗ ꯂꯩ꯫ ꯃꯆꯤꯟ ꯌꯧꯗꯦ꯫
+
+ꯃꯍꯥꯛꯅ ꯆꯐꯨꯕꯨ ꯏꯟꯈꯤ, ꯆꯐꯨ ꯂꯦꯡꯗꯦ꯫ ꯃꯍꯥꯛꯅ ꯆꯐꯨꯕꯨ ꯆꯩꯈꯤ, ꯆꯐꯨꯅ ꯇꯥꯗꯦ꯫
+
+ꯑꯗꯨꯗꯒꯤ ꯃꯍꯥꯛꯅ ꯅꯨꯡ ꯃꯆꯥꯁꯤꯡ ꯎꯈꯤ꯫ ꯃꯍꯥꯛꯅ ꯅꯨꯡ ꯑꯃ ꯍꯥꯞꯈꯤ… ꯇꯞ! ꯏꯁꯤꯡ ꯈꯔ ꯀꯥꯈꯤ꯫ ꯑꯃꯨꯛ ꯑꯃ ꯍꯥꯞꯈꯤ… ꯇꯞ! ꯇꯞ, ꯇꯞ, ꯇꯞ… ꯏꯁꯤꯡ ꯃꯊꯛꯇ ꯌꯧꯔꯛꯈꯤ! ꯀ꯭ꯋꯥꯛꯅ ꯄꯨꯛ ꯊꯟꯅ ꯏꯁꯤꯡ ꯊꯛꯈꯤ꯫
+
+ꯑꯇꯣꯞꯄ ꯀ꯭ꯋꯥꯛ ꯑꯃꯅ ꯄꯨꯝꯅꯃꯛ ꯌꯦꯡꯈꯤ꯫ ꯃꯍꯥꯛꯅ ꯍꯥꯏꯈꯤ, "ꯍꯣꯏ! ꯂꯧꯁꯤꯡ ꯑꯁꯤꯅꯤ!" ꯃꯍꯥꯛ ꯇꯨꯔꯦꯜꯗ ꯄꯥꯏꯔꯒ ꯆꯠꯈꯤ, ꯅꯨꯡ ꯍꯥꯞꯄ ꯍꯧꯈꯤ꯫
+
+ꯃꯍꯥꯛ ꯉꯁꯤꯁꯨ ꯃꯐꯝ ꯑꯗꯨꯗ ꯂꯩꯔꯤ… ꯅꯨꯡ ꯍꯥꯞꯂꯤ꯫
+
+ꯃꯔꯝ ꯑꯗꯨꯅ ꯅꯤꯡꯁꯤꯡꯕꯤꯌꯨ: ꯂꯧꯁꯤꯡ ꯈꯛꯇ ꯇꯝꯒꯅꯨ, ꯈꯟꯕꯁꯨ ꯇꯝꯃꯨ꯫
 
 ## Marathi (मराठी)
 
@@ -1209,6 +1640,267 @@ Not tested yet. VoxCPM2 does not list Punjabi. Punjabi has **tones**: ਘ, ਝ, 
 ਉਹ ਅੱਜ ਵੀ ਉੱਥੇ ਹੀ ਹੈ… ਰੋੜੇ ਸੁੱਟੀ ਜਾਂਦਾ ਹੈ।
 
 ਸੋ ਯਾਦ ਰੱਖਿਓ: ਸਿਰਫ਼ ਤਰੀਕਾ ਨਾ ਸਿੱਖੋ, ਸੋਚਣਾ ਸਿੱਖੋ।
+
+## Sanskrit (संस्कृतम्)
+
+**Status: not checked by a native speaker yet.** Please ask a Sanskrit teacher or speaker to read every script. Variety: simple spoken Sanskrit (सरलसंस्कृतम्), as in children's magazines and speaking camps. Script: Devanagari.
+
+### 1. Sound like a person, not a book
+
+Simple Sanskrit is still correct Sanskrit. Make it easy with short sentences, common words and few joined words.
+
+| Heavy, bookish | Simple, use this |
+|---|---|
+| तोयम्, नीरम्, वारि | जलम् |
+| वायसः | काकः |
+| long compounds | two or three small words |
+| काकेनोक्तम् | काकः अवदत् |
+| everything joined by sandhi | words written apart: सः अपि, काकः अवदत् |
+
+Joining words: तदा, ततः, अनन्तरम्, किन्तु, अतः.
+
+### 2. Respect: त्वम्, भवान्, भवती
+
+| | go! | Use |
+|---|---|---|
+| त्वम् | गच्छ | friends, children, God |
+| भवान् / भवती | गच्छतु | the usual polite form for a man / a woman |
+| भवन्तः | गच्छन्तु | many people, viewers |
+
+**भवान् takes the verb of "he", not of "you":** भवान् गच्छति, never भवान् गच्छसि.
+
+### 3. Grammar mistakes to look for
+
+- **One, two, many:** काकः, काकौ, काकाः. Two of anything need the dual.
+- **The object gets its ending:** घटम् अपश्यत्, शिलाखण्डान् अक्षिपत्.
+- **"With" and "by":** चञ्च्वा, शिलाखण्डैः.
+- **Adjectives follow the noun:** महती पिपासा, लघून् शिलाखण्डान्.
+- **Past:** अपश्यत्, अवदत्, or the present with स्म: पश्यति स्म. For a story both are fine.
+- **Before a vowel write म्, before a consonant ं is allowed:** घटम् अपश्यत्, घटं नुदति.
+- मा means "do not": मा गच्छतु.
+
+### 4. How stories begin
+
+**अस्ति कस्मिंश्चित् …** ("there is in a certain …") · **कस्मिंश्चिद् वने … प्रतिवसति स्म** ("in a certain forest lived …") · एकदा… · एषा तस्य काकस्य कथा, यः…
+
+The first two are the way the Panchatantra opens tale after tale (Sanskrit Wikisource). The Panchatantra is free to retell.
+
+### 5. Humour that works
+
+- Serious Sanskrit about a silly thing is funny by itself: सः घटं तर्जयति स्म, घटः न अशृणोत्.
+- Say it three times, change the third.
+- Doubled words: शनैः शनैः, पुनः पुनः.
+- Sound words: टप्, का का.
+
+### 6. Proverbs (found in a source)
+
+| Proverb | Meaning | Source |
+|---|---|---|
+| जलबिन्दुनिपातेन क्रमशः पूर्यते घटः | drop by drop the pot is filled | Chanakya Niti 12, Sanskrit Wikiquote |
+| उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः | work gets things done, not wishes | Sanskrit Wikiquote, सूक्तिमञ्जरी |
+| बुद्धिर्यस्य बलं तस्य | who has wit has strength | Chanakya Niti 10, Sanskrit Wikiquote |
+| अति सर्वत्र वर्जयेत् | avoid too much, everywhere | Chanakya Niti 3, Sanskrit Wikiquote |
+| शनैः पन्थाः शनैः कन्था शनैः पर्वतलङ्घनम् | slowly the road, slowly the quilt, slowly over the mountain | Sanskrit Wikiquote, मौक्तिकानि |
+| सम्पूर्णकुम्भो न करोति शब्दम् | a full pot makes no noise | Sanskrit Wikiquote |
+| अल्पविद्या भयङ्करी | a little learning is dangerous | Sanskrit Wikiquote, सूक्तयः |
+| सङ्घे शक्तिः कलौ युगे | in this age strength is in unity | Sanskrit Wikiquote, सूक्तयः |
+
+### 7. Endings
+
+- Old fables close with a verse that holds the moral. A line from the table above does the same job.
+- Moral in one short line: "अतः स्मरन्तु: …"
+- YouTube: दृश्यचित्रं रोचते चेत् लाइक् कुर्वन्तु, शेयर् कुर्वन्तु, चैनल् सब्स्क्राइब् कुर्वन्तु!
+- Instagram: फॉलो कुर्वन्तु, एतत् मित्राय प्रेषयन्तु!
+
+### 8. Spelling for a narrator voice
+
+Not tested yet. VoxCPM2 does not list Sanskrit. A Hindi voice drops the last "a" (काक instead of काक**ः**, "Ram" instead of "Rama"), which is wrong in Sanskrit. Listen for ः, for the full last vowel, and for long and short vowels.
+
+### Sanskrit: sample story
+
+एषा तस्य काकस्य कथा, यः एकं घटं जितवान्। चञ्च्वा न… शिलाखण्डैः!
+
+ग्रीष्मकालस्य मध्याह्नः आसीत्। काकस्य महती पिपासा आसीत्। "का का" इति शब्दः अपि मुखात् न निर्गच्छति स्म। तदा सः एकं घटम् अपश्यत्! सः झटिति घटस्य अन्तः अपश्यत्… जलम् आसीत्, किन्तु बहु अधः। चञ्चुः जलं न प्राप्नोत्।
+
+सः घटं नुदति स्म, घटः न अचलत्। सः घटं तर्जयति स्म, घटः न अशृणोत्।
+
+ततः सः लघून् शिलाखण्डान् अपश्यत्। सः एकं शिलाखण्डम् अक्षिपत्… टप्! जलं किञ्चित् उपरि आगच्छत्। सः द्वितीयम् अक्षिपत्… टप्! ततः तृतीयम्, ततः चतुर्थम्। टप्, टप्, टप्… जलम् उपरि आगतम्! काकः तावत् जलम् अपिबत्, यावत् उदरं वर्तुलं न अभवत्।
+
+एतत् सर्वम् अन्यः काकः पश्यति स्म। सः अवदत्, "अहो! एषः एव उपायः!" सः उड्डीय नदीम् अगच्छत्, तत्र च शिलाखण्डान् क्षेप्तुम् आरभत।
+
+सः अद्यापि तत्रैव अस्ति… शिलाखण्डान् क्षिपति।
+
+अतः स्मरन्तु: केवलम् उपायं मा पठन्तु, चिन्तनम् अपि कुर्वन्तु। जलबिन्दुनिपातेन क्रमशः पूर्यते घटः।
+
+## Santali (ᱥᱟᱱᱛᱟᱲᱤ)
+
+**Status: FIRST DRAFT, not checked by a native speaker yet.** Do not publish a script made from this guide until a Santali speaker has corrected it. Every word of the story was found in real Santali texts, but that does not prove the sentences are right. Variety: common Santali of Jharkhand, Odisha and West Bengal. Script: Ol Chiki.
+
+### 1. Sound like a person, not a book
+
+Santali is not related to Hindi, Odia or Bengali. Never translate word by word.
+
+| English | Santali |
+|---|---|
+| water | ᱫᱟᱜ |
+| stone | ᱫᱷᱤᱨᱤ |
+| pot | ᱴᱩᱠᱩᱡ |
+| crow | ᱠᱟᱹᱦᱩ |
+| bird's beak | ᱴᱷᱚᱸᱴ |
+| river | ᱜᱟᱰᱟ |
+| but | ᱢᱮᱱᱠᱷᱟᱱ |
+| after that | ᱚᱱᱟ ᱛᱟᱭᱚᱢ |
+| story | ᱠᱟᱹᱦᱱᱤ |
+
+### 2. Respect
+
+| | |
+|---|---|
+| ᱟᱢ | you, one person |
+| ᱟᱵᱮᱱ | you two |
+| ᱟᱯᱮ | you, three or more; viewers |
+
+There is no "tu, tum, aap". Respect is shown in other ways, by choosing the right family word and sometimes the form for two or more. Ask a speaker for elders and in-laws.
+
+### 3. Grammar mistakes to look for
+
+- **One, two, many:** ᱩᱱᱤ (he, she), ᱩᱱᱠᱤᱱ (those two), ᱩᱱᱠᱩ (they).
+- **Living and not living things are different.** Water: ᱢᱮᱱᱟᱜᱼᱟ. A crow: ᱢᱮᱱᱟᱭᱟ.
+- **The little "he" ᱮ stands just before the verb:** ᱫᱟᱜ ᱮ ᱧᱩ ᱠᱮᱫᱟ ("water he drank").
+- **ᱠᱮᱫᱟ after doing something to a thing, ᱮᱱᱟ after moving or changing:** ᱧᱩ ᱠᱮᱫᱟ, ᱩᱰᱟᱹᱣ ᱮᱱᱟ.
+- **Not:** ᱵᱟᱝ before the verb; do not: ᱟᱞᱚ.
+- **ᱫᱚ** marks what we are talking about: ᱠᱟᱹᱦᱩ ᱫᱚ…
+- End a sentence with ᱾ and not with । or a full stop.
+
+### 4. How stories begin
+
+ᱥᱮᱫᱟᱭ ᱡᱩᱜ ᱨᱮ… ("in olden times") · ᱢᱤᱫ ᱫᱷᱟᱣ ᱨᱮ… ("once") · ᱱᱚᱶᱟ ᱫᱚ ᱢᱤᱫ ᱠᱟᱹᱦᱩ ᱨᱮᱭᱟᱜ ᱠᱟᱹᱦᱱᱤ ᱠᱟᱱᱟ᱾
+
+The words are used in Santali Wikipedia and Wiktionary; as story openings they need a check. C. H. Bompas printed many Santal folk tales in English in 1909 (*Folklore of the Santal Parganas*, free to use): good for plots.
+
+### 5. Humour that works
+
+- Treat a thing like a person: ᱴᱩᱠᱩᱡ ᱮ ᱮᱜᱮᱨ ᱠᱮᱫᱟ, ᱴᱩᱠᱩᱡ ᱫᱚ ᱵᱟᱝ ᱟᱸᱡᱚᱢ ᱞᱮᱫᱟ᱾
+- Say it three times, change the third.
+
+### 6. Proverbs (found in a source)
+
+In Santali they are called ᱵᱷᱮᱱᱛᱟ ᱠᱟᱛᱷᱟ. We found none with a clear meaning in a source we can name. Do not invent one; ask a Santali speaker.
+
+| Proverb | Meaning | Source |
+|---|---|---|
+
+### 7. Endings
+
+- We found no fixed old closing line in a source.
+- Moral in one short spoken line: "ᱚᱱᱟᱛᱮ ᱩᱭᱦᱟᱹᱨ ᱫᱚᱦᱚᱭ ᱯᱮ: …"
+- For the YouTube and Instagram line ask a speaker, or use the English buttons.
+
+### 8. Spelling for a narrator voice
+
+Not tested yet. VoxCPM2 does not list Santali, and most voices cannot read Ol Chiki at all. Santali stops some words short in the throat (ᱫᱟᱜ, ᱢᱤᱫ), which Hindi voices do not do. Plan for a human narrator.
+
+### Santali: sample story
+
+ᱱᱚᱶᱟ ᱫᱚ ᱢᱤᱫ ᱠᱟᱹᱦᱩ ᱨᱮᱭᱟᱜ ᱠᱟᱹᱦᱱᱤ ᱠᱟᱱᱟ᱾ ᱩᱱᱤ ᱫᱚ ᱢᱤᱫᱴᱟᱹᱝ ᱴᱩᱠᱩᱡ ᱮ ᱦᱟᱨᱟᱣ ᱠᱮᱫᱟ᱾ ᱴᱷᱚᱸᱴ ᱛᱮ ᱫᱚ ᱵᱟᱝ… ᱫᱷᱤᱨᱤ ᱛᱮ!
+
+ᱢᱤᱫ ᱫᱤᱱ ᱟᱹᱰᱤ ᱞᱚᱞᱚ ᱛᱟᱦᱮᱸ ᱠᱟᱱᱟ᱾ ᱠᱟᱹᱦᱩ ᱫᱚ ᱟᱹᱰᱤ ᱛᱮᱛᱟᱝ ᱮᱫᱮ ᱛᱟᱦᱮᱸ ᱠᱟᱱᱟ᱾ ᱩᱱᱤ ᱫᱚ ᱢᱤᱫᱴᱟᱹᱝ ᱴᱩᱠᱩᱡ ᱮ ᱧᱮᱞ ᱧᱟᱢ ᱠᱮᱫᱟ! ᱫᱟᱜ ᱫᱚ ᱢᱮᱱᱟᱜᱼᱟ, ᱢᱮᱱᱠᱷᱟᱱ ᱟᱹᱰᱤ ᱞᱟᱛᱟᱨ ᱨᱮ᱾ ᱴᱷᱚᱸᱴ ᱫᱚ ᱵᱟᱝ ᱥᱮᱴᱮᱨ ᱞᱮᱱᱟ᱾
+
+ᱠᱟᱹᱦᱩ ᱫᱚ ᱴᱩᱠᱩᱡ ᱮ ᱴᱷᱮᱞᱟᱣ ᱠᱮᱫᱟ, ᱴᱩᱠᱩᱡ ᱫᱚ ᱵᱟᱝ ᱞᱟᱲᱟᱣ ᱞᱮᱱᱟ᱾ ᱠᱟᱹᱦᱩ ᱫᱚ ᱴᱩᱠᱩᱡ ᱮ ᱮᱜᱮᱨ ᱠᱮᱫᱟ, ᱴᱩᱠᱩᱡ ᱫᱚ ᱵᱟᱝ ᱟᱸᱡᱚᱢ ᱞᱮᱫᱟ᱾
+
+ᱚᱱᱟ ᱛᱟᱭᱚᱢ ᱩᱱᱤ ᱫᱚ ᱦᱩᱰᱤᱧ ᱫᱷᱤᱨᱤ ᱠᱚ ᱮ ᱧᱮᱞ ᱠᱮᱫᱟ᱾ ᱢᱤᱫᱴᱟᱹᱝ ᱫᱷᱤᱨᱤ ᱮ ᱟᱫᱮᱨ ᱠᱮᱫᱟ… ᱴᱚᱯ! ᱫᱟᱜ ᱫᱚ ᱱᱟᱥᱮ ᱪᱮᱛᱟᱱ ᱛᱮ ᱨᱟᱠᱟᱵ ᱮᱱᱟ᱾ ᱟᱨ ᱢᱤᱫᱴᱟᱹᱝ… ᱴᱚᱯ! ᱴᱚᱯ, ᱴᱚᱯ, ᱴᱚᱯ… ᱫᱟᱜ ᱫᱚ ᱪᱮᱛᱟᱱ ᱛᱮ ᱥᱮᱴᱮᱨ ᱮᱱᱟ! ᱠᱟᱹᱦᱩ ᱫᱚ ᱞᱟᱡ ᱯᱮᱨᱮᱡ ᱫᱟᱜ ᱮ ᱧᱩ ᱠᱮᱫᱟ᱾
+
+ᱮᱴᱟᱜ ᱢᱤᱫ ᱠᱟᱹᱦᱩ ᱫᱚ ᱡᱷᱚᱛᱚ ᱮ ᱧᱮᱞ ᱮᱫ ᱛᱟᱦᱮᱸᱱᱟ᱾ ᱩᱱᱤ ᱫᱚᱭ ᱢᱮᱱ ᱠᱮᱫᱟ, "ᱚᱦᱚ! ᱱᱚᱶᱟ ᱜᱮ ᱵᱩᱫᱷᱤ!" ᱩᱱᱤ ᱫᱚ ᱜᱟᱰᱟ ᱛᱮ ᱩᱰᱟᱹᱣ ᱮᱱᱟ, ᱟᱨ ᱫᱷᱤᱨᱤ ᱟᱫᱮᱨ ᱮ ᱮᱦᱚᱵ ᱠᱮᱫᱟ᱾
+
+ᱛᱮᱦᱮᱧ ᱦᱚᱸ ᱩᱱᱤ ᱫᱚ ᱚᱸᱰᱮ ᱜᱮ ᱢᱮᱱᱟᱭᱟ… ᱫᱷᱤᱨᱤ ᱮ ᱟᱫᱮᱨ ᱮᱫᱟ᱾
+
+ᱚᱱᱟᱛᱮ ᱩᱭᱦᱟᱹᱨ ᱫᱚᱦᱚᱭ ᱯᱮ: ᱮᱥᱠᱟᱨ ᱵᱩᱫᱷᱤ ᱫᱚ ᱟᱞᱚ ᱯᱮ ᱪᱮᱫᱟ, ᱩᱭᱦᱟᱹᱨ ᱦᱚᱸ ᱪᱮᱫ ᱯᱮ᱾
+
+## Sindhi (سنڌي)
+
+**Status: not checked by a native speaker yet.** Variety: common spoken Sindhi, as understood in Sindh and by Sindhi families in India. Script: Sindhi, written from right to left. In India many people read Sindhi in Devanagari; for them the captions need a second version.
+
+### 1. Sound like a person, not a book
+
+| Written, stiff, or Urdu | Spoken, use this |
+|---|---|
+| آب | پاڻي |
+| ليڪن | پر |
+| نهايت | تمام، ڏاڍو |
+| فوراً | جهٽ |
+| ترڪيب | اٽڪل |
+| صرف | رڳو |
+
+Joining words: پوءِ، ايتري ۾، پر، بس، سو.
+
+### 2. Respect: تون، توهان
+
+| | come! | Use |
+|---|---|---|
+| تون | اچ | friends, children, mother, God |
+| توهان (also اوهان) | اچو | elders, strangers, viewers |
+
+He or she: هو, هيءَ; with respect the verb is plural: راجا آيا. ادا (brother), ادي (sister), سائين (sir) make a line warm.
+
+### 3. Grammar mistakes to look for
+
+- **Changed form before a small word:** دلو → دلي کي, پٿر → پٿرن تي, ڪانءُ → ڪانءَ کي.
+- **Finished actions that have an object** use the changed form without any "ne": ڪانءَ پاڻي پيتو, هن پٿر وڌو.
+- **Gender:** پاڻي آيو, چهنب پهتي, اُڃ لڳي.
+- **Special letters are not decoration:** ڪ is k, ک is kh; ڏ ڄ ڳ ٻ are the "swallowed" sounds of Sindhi; ڻ is not ن.
+- ۽ means "and", ۾ means "in". Do not write Urdu اور or میں.
+- Use ۔ or . the same way all through, and ، ؟ in captions.
+
+### 4. How stories begin
+
+**هڪڙو بادشاهه هو…** · هڪ ڳوٺ ۾… · هيءَ ڪهاڻي اُن ڪانءَ جي آهي، جنهن…
+
+A tale to look at: "اڃا ته ائٽ، مان ننڍڙي آهيان", about a girl who sings to her spinning wheel to wake the watchman while a thief is in the house (Sindhi Wikipedia). It is old and good for a Short. The openings above are common, but we have not yet found them in a free old text.
+
+### 5. Humour that works
+
+- Treat a thing like a person: دلي کي دڙڪو ڏنو، دلي ٻڌو ئي نه.
+- ئي makes a joke stronger: چُريو ئي نه, اتي ئي آهي.
+- Doubled words: آهستي آهستي, ننڍڙا ننڍڙا.
+- Sound words: ٽپ, ڌڙام, ڪان ڪان.
+
+### 6. Proverbs (found in a source)
+
+In Sindhi they are called پهاڪا.
+
+| Proverb | Meaning | Source |
+|---|---|---|
+| ٻڌيءَ ۾ برڪت آهي | in unity there is blessing | Sindhi Wikipedia, چوڻي |
+| ٻه ته ٻارهن | two together are as good as twelve | Sindhi Wikipedia, چوڻي |
+| اَڇي ڏاڙهي، اَٽو خراب | white beard, spoiled flour: old enough to know better | Sindhi Wikipedia, پهاڪن جي فهرست |
+| ڪُتو به پنهنجي مالڪ کي سُڃاڻي ٿو | even a dog knows its master | Sindhi Wikipedia, پهاڪن جي فهرست |
+
+### 7. Endings
+
+- We found no fixed old closing line in a source. Do you know one from your home? Please tell us.
+- Moral in one short spoken line: "سو ياد رکجو: …"
+- YouTube: وڊيو لائيڪ ڪريو، شيئر ڪريو، ۽ چينل سبسڪرائيب ڪريو!
+- Instagram: فالو ڪريو، ۽ هيءَ وڊيو پنهنجي دوست کي شيئر ڪريو!
+
+### 8. Spelling for a narrator voice
+
+Not tested yet. VoxCPM2 does not list Sindhi. Hindi and Urdu voices do not have ڏ ڄ ڳ ٻ, and they drop the very short last vowels (ڪانءُ, هٿُ), which carry grammar in Sindhi. Listen with a Sindhi speaker.
+
+### Sindhi: sample story
+
+هيءَ ڪهاڻي اُن ڪانءَ جي آهي، جنهن هڪ دلي کي هارائي ڇڏيو. چهنب سان نه… پٿرن سان!
+
+گرميءَ جي منجهند هئي. ڪانءَ کي ايڏي اُڃ لڳي هئي، جو ڪان ڪان به نه پئي نڪتي. ايتري ۾ هن کي هڪ دلو نظر آيو! هن جهٽ اندر جهاتي پاتي… پاڻي ته هو، پر بلڪل هيٺ. چهنب پهتي ئي نه.
+
+هن دلي کي ڌڪو ڏنو، دلو چُريو ئي نه. هن دلي کي دڙڪو ڏنو، دلي ٻڌو ئي نه.
+
+پوءِ هن جي نظر ننڍڙن پٿرن تي پئي. هن هڪ پٿر وڌو… ٽپ! پاڻي ٿورو مٿي آيو. ٻيو وڌو… ٽپ! پوءِ ٽيون، پوءِ چوٿون. ٽپ، ٽپ، ٽپ… ۽ پاڻي مٿي اچي ويو! ڪانءَ ايترو پاڻي پيتو، جو پيٽ گول ٿي ويو.
+
+اهو سڀ هڪ ٻيو ڪانءُ ڏسي رهيو هو. هن چيو، "اڇا! ته هيءَ آهي اٽڪل!" بس، هو اڏامي نديءَ تي پهتو ۽ پٿر وجهڻ لڳو.
+
+هو اڄ به اتي ئي آهي… پٿر وجهي رهيو آهي.
+
+سو ياد رکجو: رڳو اٽڪل نه سکو، سوچڻ به سکو.
 
 ## Tamil (தமிழ்)
 

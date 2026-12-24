@@ -1,0 +1,46 @@
+{
+ "code": "ks",
+ "name": "Kashmiri",
+ "own_name": "کٲشُر",
+ "script": "Kashmiri (Arabic letters)",
+ "range": [
+  "0620",
+  "06D3"
+ ],
+ "wpm": 125,
+ "wpm_from": "estimate: measure your own narrator",
+ "voxcpm2": false,
+ "data": {
+  "kaikki": "Kashmiri",
+  "tatoeba": "kas",
+  "wikis": [
+   "kswiki",
+   "kswiktionary"
+  ]
+ },
+ "levels": {
+  "low": [
+   "ژٕ",
+   "ژےٚ"
+  ],
+  "high": [
+   "تۄہؠ",
+   "تۄہہِ",
+   "تہؠ"
+  ]
+ },
+ "bookish": {
+  "لیکن": "مگر",
+  "پانی": "آب"
+ },
+ "voice": {},
+ "status": "draft",
+ "checked_by": [],
+ "version": "0.4",
+ "endings": [
+  "س",
+  "ن",
+  "چ",
+  "ک"
+ ]
+}

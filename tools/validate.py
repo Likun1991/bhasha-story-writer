@@ -20,6 +20,8 @@ def problems():
         if sum(lo <= ord(c) <= hi for c in s) < 200: P.append(f'{d.name}: the story is not in its own script')
         if L['status'] == 'checked' and not L['checked_by']: P.append(f'{d.name}: says checked, but by nobody')
         if L['status'] != 'checked' and 'not checked by a native speaker' not in g: P.append(f'{d.name}: the guide must say it is not checked yet')
+        if L['status'] not in ('draft', 'not checked', 'checked'): P.append(f'{d.name}: status must be draft, not checked or checked')
+        if (L['status'] == 'draft') != ('FIRST DRAFT' in g): P.append(f'{d.name}: "FIRST DRAFT" in the guide and the status in language.json must agree')
         if d.name != 'en':
             for row in re.findall(r'^\|(.+)\|$', g.split('## 6.')[1].split('## 7.')[0], re.M)[2:]:
                 if len(row.split('|')) < 3 or not row.split('|')[2].strip(): P.append(f'{d.name}: a proverb has no source: {row.strip()[:40]}')

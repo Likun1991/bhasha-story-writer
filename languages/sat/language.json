@@ -1,0 +1,34 @@
+{
+ "code": "sat",
+ "name": "Santali",
+ "own_name": "ᱥᱟᱱᱛᱟᱲᱤ",
+ "script": "Ol Chiki",
+ "range": [
+  "1C50",
+  "1C7F"
+ ],
+ "wpm": 125,
+ "wpm_from": "estimate: measure your own narrator",
+ "voxcpm2": false,
+ "data": {
+  "kaikki": "Santali",
+  "tatoeba": "sat",
+  "wikis": [
+   "satwiki",
+   "satwiktionary"
+  ]
+ },
+ "levels": {},
+ "bookish": {},
+ "voice": {},
+ "status": "draft",
+ "checked_by": [],
+ "version": "0.4",
+ "endings": [
+  "ᱟ",
+  "ᱭ",
+  "ᱨᱮ",
+  "ᱛᱮ",
+  "ᱠᱚ"
+ ]
+}

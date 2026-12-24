@@ -10,7 +10,7 @@ import bz2, collections, json, re, sqlite3, sys, time, unicodedata, urllib.error
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-UA = {'User-Agent': 'bhasha-story-writer/0.3 (language data download)'}
+UA = {'User-Agent': 'bhasha-story-writer/0.4 (language data download)'}
 
 
 def fetch(url, to, yes, first_mb=0):
@@ -58,9 +58,9 @@ def build(code, L, folder):
             if len(p) >= 3: c.execute('insert into sentence values(?,?)', (p[0], norm(p[2]))); k += 1
     C = collections.Counter(); lo, hi = L['range']; word = re.compile(f"[{chr(int(lo, 16))}-{chr(int(hi, 16))}\u200c\u200d'’]+")      # how often each spelling appears in real texts
     for t in sorted(folder.glob(f'{code}_wiki_*.xml.bz2')):
-        for line in lines(t): C.update(norm(w).replace('’', "'").strip("'।॥") for w in word.findall(line))
+        for line in lines(t): C.update(norm(w).replace('’', "'").strip("'।॥᱾꯫۔") for w in word.findall(line))
     if t := [s for (s,) in c.execute('select s from sentence')]:
-        for s in t: C.update(norm(w).strip("'।॥") for w in word.findall(s))
+        for s in t: C.update(norm(w).strip("'।॥᱾꯫۔") for w in word.findall(s))
     c.executemany('insert into seen values(?,?)', sorted((w, n) for w, n in C.items() if len(w) > 1 and (n > 1 or len(C) < 1_000_000))); print(f'{len(C)} different spellings seen in real texts')
     c.executescript('create index i1 on word(w); create index i2 on form(f);'); c.commit(); c.close(); tmp.replace(db); print(f'{db.name}: {n} meanings, {m} word forms, {k} sentences')
 
@@ -69,7 +69,9 @@ if __name__ == '__main__':
     if len(sys.argv) < 2: sys.exit(__doc__)
     code = sys.argv[1]; f = ROOT / 'languages' / code / 'language.json'
     if not f.exists(): sys.exit(f'no language {code}: see languages/')
-    J = json.loads(f.read_text(encoding='utf-8')); L = {**J['data'], 'range': J['range']}; folder = ROOT / 'data'; folder.mkdir(exist_ok=True)
+    J = json.loads(f.read_text(encoding='utf-8')); L = {**J['data'], 'range': J['range']}; folder = ROOT / 'data'
+    if not any(L.get(k) for k in ('kaikki', 'tatoeba', 'wikis')): sys.exit(f'There is no free word data for {J["name"]} yet.')
+    folder.mkdir(exist_ok=True)
     if L.get('kaikki'): name = L['kaikki']; fetch(f'https://kaikki.org/dictionary/{name}/kaikki.org-dictionary-{name}.jsonl'.replace(' ', '%20'), folder / f'{code}.jsonl', '--yes' in sys.argv)
     if L.get('tatoeba'): t = L['tatoeba']; fetch(f'https://downloads.tatoeba.org/exports/per_language/{t}/{t}_sentences.tsv.bz2', folder / f'{code}_sentences.tsv.bz2', '--yes' in sys.argv)
     for w in L.get('wikis', []): fetch(f'https://dumps.wikimedia.org/{w}/latest/{w}-latest-pages-articles.xml.bz2', folder / f'{code}_wiki_{w}.xml.bz2', '--yes' in sys.argv, L.get('first_mb', {}).get(w, 0))

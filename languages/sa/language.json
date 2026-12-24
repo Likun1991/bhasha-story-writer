@@ -1,0 +1,58 @@
+{
+ "code": "sa",
+ "name": "Sanskrit",
+ "own_name": "संस्कृतम्",
+ "script": "Devanagari",
+ "range": [
+  "0900",
+  "097F"
+ ],
+ "wpm": 95,
+ "wpm_from": "estimate: measure your own narrator",
+ "voxcpm2": false,
+ "data": {
+  "kaikki": "Sanskrit",
+  "tatoeba": "san",
+  "wikis": [
+   "sawiki",
+   "sawikiquote",
+   "sawikibooks",
+   "sawikisource"
+  ],
+  "first_mb": {
+   "sawikisource": 60
+  }
+ },
+ "levels": {
+  "low": [
+   "त्वम्",
+   "त्वं",
+   "तव",
+   "तुभ्यम्"
+  ],
+  "high": [
+   "भवान्",
+   "भवती",
+   "भवतः",
+   "भवन्तः"
+  ]
+ },
+ "bookish": {
+  "तोयम्": "जलम्",
+  "नीरम्": "जलम्",
+  "वायसः": "काकः",
+  "द्विकः": "काकः",
+  "अतीव": "बहु"
+ },
+ "voice": {},
+ "status": "not checked",
+ "checked_by": [],
+ "version": "0.4",
+ "endings": [
+  "म्",
+  "ः",
+  "ं",
+  "ैव",
+  "ापि"
+ ]
+}

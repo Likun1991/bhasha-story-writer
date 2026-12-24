@@ -8,6 +8,8 @@ You do not need to know programming. You need to speak the language at home.
 2. Read the guide. Is a word old-fashioned, rude, or from another region? Is a proverb wrong or explained wrongly?
 3. Send your notes with a GitHub issue ("Language check"), or change the file, run `python tools/build_chat_files.py`, and open a pull request.
 
+"Draft" means that nobody should publish in this language yet. When one native speaker has corrected both files, it becomes "not checked".
+
 A language becomes "checked" when two native speakers have read both files and their corrections are in. Then set `"status": "checked"` in `language.json`, add the names they want to show to `checked_by`, and change the status line in the guide.
 
 ## Add a language

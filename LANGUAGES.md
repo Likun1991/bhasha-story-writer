@@ -8,20 +8,21 @@ Hindi (58,698), English (1,795,048), Bengali (16,050), Odia (5,111), Tamil (28,7
 
 Maithili and Bhojpuri have guides too, but no free dictionary: only the spellings in their own Wikipedia can be compared. They need native speakers the most.
 
-## Next: the other official languages of India
+Sanskrit (31,278), Konkani (1,475) and Sindhi (2,182) have small or old-fashioned dictionaries, but a lot of real text to compare with.
 
-| Language | Code | Dictionary | Note |
+## First drafts: native speakers needed most
+
+| Language | Code | Dictionary | What we could compare with |
 |---|---|---|---|
-| Sanskrit | sa | 31,278 | for quotations and old tales |
-| Kashmiri | ks | 3,368 | two scripts |
-| Sindhi | sd | 2,182 | two scripts |
-| Konkani | kok | 1,475 | |
-| Manipuri | mni | 1,117 | two scripts |
-| Santali | sat | 1,101 | Ol Chiki script |
-| Dogri | doi | very little | native writers needed first |
-| Bodo | brx | very little | native writers needed first |
+| Kashmiri | ks | 3,368 | Wikipedia, story descriptions, translated sentences |
+| Santali | sat | 1,101 | Wikipedia, 6,355 everyday sentences, story descriptions |
+| Manipuri | mni | 1,117 | Wikipedia |
+| Bodo | brx | none | a test wiki, story descriptions, a book of tales from 1895 |
+| Dogri | doi | none | almost nothing |
 
-Also wanted: Sambalpuri, Tulu, Punjabi in Shahmukhi letters, and other home languages.
+## Next: home languages
+
+Sambalpuri, Tulu, Punjabi in Shahmukhi letters, Chhattisgarhi, Rajasthani, Magahi, Garhwali, Kumaoni, Mizo, Khasi, Kokborok, and more.
 
 ## After that: big world languages
 

@@ -1,5 +1,10 @@
 # Changes
 
+## 0.4.0 (2026-12-24)
+- All 22 official languages of India. New: Sanskrit, Konkani, Sindhi, and as first drafts Dogri, Kashmiri, Manipuri, Santali and Bodo.
+- New status "draft": the skill, the chat instructions and `check_script.py` warn that a native speaker must correct the script first.
+- `check_script.py` reads Meetei Mayek and Ol Chiki letters and sentence marks.
+
 ## 0.3.0 (2026-12-24)
 - Six more languages: Kannada, Assamese, Urdu, Nepali, Maithili, Bhojpuri. Not checked by native speakers yet; there is no free dictionary for the last two.
 - Works in ChatGPT and Codex as well as Claude: `plugin.json`, `.agents/plugins/marketplace.json`, `AGENTS.md`, and the folder `chat/` with one file to upload in the browser.

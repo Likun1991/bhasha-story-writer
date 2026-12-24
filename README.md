@@ -24,12 +24,24 @@ It is a set of small language guides, a skill that works in **Claude and ChatGPT
 | Nepali नेपाली | [guide](languages/ne/guide.md) | [story](languages/ne/story.md) | not yet |
 | Maithili मैथिली | [guide](languages/mai/guide.md) | [story](languages/mai/story.md) | not yet |
 | Bhojpuri भोजपुरी | [guide](languages/bho/guide.md) | [story](languages/bho/story.md) | not yet |
+| Sanskrit संस्कृतम् | [guide](languages/sa/guide.md) | [story](languages/sa/story.md) | not yet |
+| Konkani कोंकणी | [guide](languages/kok/guide.md) | [story](languages/kok/story.md) | not yet |
+| Sindhi سنڌي | [guide](languages/sd/guide.md) | [story](languages/sd/story.md) | not yet |
+| Dogri डोगरी | [guide](languages/doi/guide.md) | [story](languages/doi/story.md) | **first draft** |
+| Kashmiri کٲشُر | [guide](languages/ks/guide.md) | [story](languages/ks/story.md) | **first draft** |
+| Manipuri ꯃꯤꯇꯩꯂꯣꯟ | [guide](languages/mni/guide.md) | [story](languages/mni/story.md) | **first draft** |
+| Santali ᱥᱟᱱᱛᱟᱲᱤ | [guide](languages/sat/guide.md) | [story](languages/sat/story.md) | **first draft** |
+| Bodo बर' | [guide](languages/brx/guide.md) | [story](languages/brx/story.md) | **first draft** |
+
+These are all 22 official languages of India, plus English and Bhojpuri.
+
+**First draft** means: do not publish a script in this language until a native speaker has corrected it. There was too little free writing to check with.
 
 **These guides were written with AI help.** Words and proverbs were compared with free dictionaries and old books, but only a native speaker can say if a story sounds right. Maithili and Bhojpuri are the least certain, because there is no free dictionary for them. Please check before you publish a script. Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md). Next languages: [LANGUAGES.md](LANGUAGES.md).
 
 Each guide has: spoken words instead of bookish ones, respect words, common grammar mistakes, story openings, humour, proverbs with their source, endings, and spelling for a narrator voice.
 
-All sixteen stories are the same tale, a crow and a pot, so you can compare how each language tells it.
+All twenty-four stories are the same tale, a crow and a pot, so you can compare how each language tells it.
 
 ## Use it in the browser (ChatGPT or Claude, no programming)
 
@@ -70,12 +82,12 @@ python tools/get_data.py or                                free word data for Od
 python tools/lookup.py or ମାଠିଆ                            is this a real word?
 python tools/lookup.py hi --english pot                    find a word by its English meaning
 python tools/check_script.py or script.txt --seconds 60    length, long sentences, mixed respect, bookish words, unknown words
-python tools/new_language.py kok Konkani कोंकणी            start a new language
+python tools/new_language.py tcy Tulu ತುಳು                     start a new language
 python tools/validate.py                                   is every language folder complete?
 python tools/build_chat_files.py                           make the files in chat/ again after a change
 ```
 
-Downloads in MB: Bengali 40, Odia 70, Punjabi 75, Gujarati 90, Malayalam 95, Marathi 100, Tamil 130, Hindi 170, Telugu 205, Kannada 110, Assamese 160, Urdu 125, Nepali 80, Maithili 15, Bhojpuri 20. For English only example sentences are used, because its dictionary is 3.4 GB.
+Downloads in MB: Bengali 40, Odia 70, Punjabi 75, Gujarati 90, Malayalam 95, Marathi 100, Tamil 130, Hindi 170, Telugu 205, Kannada 110, Assamese 160, Urdu 125, Nepali 80, Maithili 15, Bhojpuri 20, Sanskrit 300, Konkani 15, Sindhi 70, Kashmiri 20, Manipuri 10, Santali 35. For Dogri and Bodo there is no free word data. For English only example sentences are used, because its dictionary is 3.4 GB.
 
 ## What it cannot do
 

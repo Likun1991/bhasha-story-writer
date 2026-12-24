@@ -1,0 +1,51 @@
+{
+ "code": "sd",
+ "name": "Sindhi",
+ "own_name": "سنڌي",
+ "script": "Sindhi (Arabic letters)",
+ "range": [
+  "0620",
+  "06FF"
+ ],
+ "wpm": 130,
+ "wpm_from": "estimate: measure your own narrator",
+ "voxcpm2": false,
+ "data": {
+  "kaikki": "Sindhi",
+  "tatoeba": "snd",
+  "wikis": [
+   "sdwiki",
+   "sdwiktionary"
+  ]
+ },
+ "levels": {
+  "low": [
+   "تون",
+   "توکي",
+   "تنهنجو"
+  ],
+  "high": [
+   "توهان",
+   "اوهان",
+   "توهانجو"
+  ]
+ },
+ "bookish": {
+  "آب": "پاڻي",
+  "ليڪن": "پر",
+  "نهايت": "تمام",
+  "فورا": "جهٽ"
+ },
+ "voice": {},
+ "status": "not checked",
+ "checked_by": [],
+ "version": "0.4",
+ "endings": [
+  "ن",
+  "ءَ",
+  "ء",
+  "ين",
+  "جو",
+  "جي"
+ ]
+}

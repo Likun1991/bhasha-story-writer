@@ -1,0 +1,75 @@
+{
+ "code": "kn",
+ "name": "Kannada",
+ "own_name": "ಕನ್ನಡ",
+ "script": "Kannada",
+ "range": [
+  "0C80",
+  "0CFF"
+ ],
+ "wpm": 105,
+ "wpm_from": "estimate: measure your own narrator",
+ "voxcpm2": false,
+ "data": {
+  "kaikki": "Kannada",
+  "tatoeba": "kan",
+  "wikis": [
+   "knwiktionary",
+   "knwikisource"
+  ]
+ },
+ "levels": {
+  "low": [
+   "ನೀನು",
+   "ನಿನ್ನ",
+   "ನಿನಗೆ",
+   "ನಿನ್ನನ್ನು"
+  ],
+  "polite": [
+   "ನೀವು",
+   "ನಿಮ್ಮ",
+   "ನಿಮಗೆ",
+   "ನಿಮ್ಮನ್ನು"
+  ],
+  "high": [
+   "ತಾವು",
+   "ತಮಗೆ"
+  ]
+ },
+ "bookish": {
+  "ಜಲ": "ನೀರು",
+  "ಆದರೆ": "ಆದ್ರೆ",
+  "ಅತ್ಯಂತ": "ತುಂಬಾ",
+  "ಶೀಘ್ರವಾಗಿ": "ಬೇಗ",
+  "ಮತ್ತು": "-ಊ … -ಊ, or join the sentences",
+  "ಭೋಜನ": "ಊಟ"
+ },
+ "voice": {},
+ "status": "not checked",
+ "checked_by": [],
+ "version": "0.3",
+ "endings": [
+  "ಯನ್ನು",
+  "ವನ್ನು",
+  "ನ್ನು",
+  "ಗಳನ್ನು",
+  "ಗಳು",
+  "ಗೆ",
+  "ಕ್ಕೆ",
+  "ಿಗೆ",
+  "ದಲ್ಲಿ",
+  "ಯಲ್ಲಿ",
+  "ಲ್ಲಿ",
+  "ದಿಂದ",
+  "ಯಿಂದ",
+  "ಿಂದ",
+  "ದ",
+  "ಯ",
+  "ಿನ",
+  "ೂ",
+  "ೇ",
+  "ನೇ",
+  "ವೇ",
+  "ಂತೆ"
+ ]
+}

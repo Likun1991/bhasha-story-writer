@@ -1,0 +1,54 @@
+{
+ "code": "pa",
+ "name": "Punjabi",
+ "own_name": "ਪੰਜਾਬੀ",
+ "script": "Gurmukhi",
+ "range": [
+  "0A00",
+  "0A7F"
+ ],
+ "wpm": 140,
+ "wpm_from": "estimate: measure your own narrator",
+ "voxcpm2": false,
+ "data": {
+  "kaikki": "Punjabi",
+  "tatoeba": "pan",
+  "wikis": [
+   "pawiktionary",
+   "pawikisource"
+  ]
+ },
+ "levels": {
+  "low": [
+   "ਤੂੰ",
+   "ਤੈਨੂੰ",
+   "ਤੇਰਾ",
+   "ਤੇਰੀ",
+   "ਤੇਰੇ"
+  ],
+  "high": [
+   "ਤੁਸੀਂ",
+   "ਤੁਹਾਨੂੰ",
+   "ਤੁਹਾਡਾ",
+   "ਤੁਹਾਡੀ",
+   "ਤੁਹਾਡੇ"
+  ]
+ },
+ "bookish": {
+  "ਜਲ": "ਪਾਣੀ",
+  "ਕਿੰਤੂ": "ਪਰ",
+  "ਪਰੰਤੂ": "ਪਰ",
+  "ਅਤਿਅੰਤ": "ਬਹੁਤ",
+  "ਏਵੰ": "ਤੇ",
+  "ਅਤੇ": "ਤੇ (when speaking)",
+  "ਉਪਰੰਤ": "ਫਿਰ, ਬਾਅਦ"
+ },
+ "voice": {},
+ "status": "not checked",
+ "checked_by": [],
+ "version": "0.2",
+ "endings": [
+  "ਾਂ",
+  "ੋਂ"
+ ]
+}

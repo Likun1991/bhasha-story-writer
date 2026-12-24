@@ -6,17 +6,22 @@ Sources (keep their credit if you share anything made from them, see DATA_LICENS
   Tatoeba sentences                    CC BY 2.0 FR
   Wikipedia, Wiktionary, Wikisource in the language itself   CC BY-SA 4.0: only counted, to see which spellings people really use
 Python 3.9 or newer, no extra packages."""
-import bz2, collections, json, re, sqlite3, sys, unicodedata, urllib.request
+import bz2, collections, json, re, sqlite3, sys, time, unicodedata, urllib.error, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-UA = {'User-Agent': 'bhasha-story-writer/0.1 (language data download)'}
+UA = {'User-Agent': 'bhasha-story-writer/0.3 (language data download)'}
 
 
-def fetch(url, to, yes):
+def fetch(url, to, yes, first_mb=0):
+    """first_mb: take only the beginning of a very big file; that is enough to count spellings"""
     if to.exists(): print('have', to.name); return True
-    try: r = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60)
-    except Exception as e: print('not available:', url, e); return False
+    for wait in (20, 40, 80, 0):
+        try: r = urllib.request.urlopen(urllib.request.Request(url, headers={**UA, 'Range': f'bytes=0-{first_mb * 1000000 - 1}'} if first_mb else UA), timeout=60); break
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or not wait: print('not available:', url, e); return False
+            print(f'the server is busy, trying again in {wait} seconds'); time.sleep(wait)      # Wikimedia allows two downloads at a time
+        except Exception as e: print('not available:', url, e); return False
     size = int(r.headers.get('Content-Length') or 0); print(f'{to.name}: {size / 1e6:.1f} MB from {url}')
     if size > 50e6 and not yes and input('Download it? (y/n) ').strip().lower() != 'y': return False
     part = to.with_suffix(to.suffix + '.part')
@@ -26,7 +31,12 @@ def fetch(url, to, yes):
     part.replace(to); return True
 
 
-def norm(s): return unicodedata.normalize('NFC', s).replace('\u200d', '').replace('\u200c', '').strip()
+def lines(t):
+    try: yield from bz2.open(t, 'rt', encoding='utf-8', errors='ignore')
+    except EOFError: pass      # only the first part of the file was downloaded
+
+
+def norm(s): return re.sub('[\u064b-\u0652\u200c\u200d]', '', unicodedata.normalize('NFC', s)).strip()      # Urdu vowel marks are optional
 
 
 def build(code, L, folder):
@@ -48,10 +58,10 @@ def build(code, L, folder):
             if len(p) >= 3: c.execute('insert into sentence values(?,?)', (p[0], norm(p[2]))); k += 1
     C = collections.Counter(); lo, hi = L['range']; word = re.compile(f"[{chr(int(lo, 16))}-{chr(int(hi, 16))}\u200c\u200d'’]+")      # how often each spelling appears in real texts
     for t in sorted(folder.glob(f'{code}_wiki_*.xml.bz2')):
-        for line in bz2.open(t, 'rt', encoding='utf-8', errors='ignore'): C.update(norm(w).replace('’', "'").strip("'।॥") for w in word.findall(line))
+        for line in lines(t): C.update(norm(w).replace('’', "'").strip("'।॥") for w in word.findall(line))
     if t := [s for (s,) in c.execute('select s from sentence')]:
         for s in t: C.update(norm(w).strip("'।॥") for w in word.findall(s))
-    c.executemany('insert into seen values(?,?)', [(w, n) for w, n in C.items() if len(w) > 1]); print(f'{len(C)} different spellings seen in real texts')
+    c.executemany('insert into seen values(?,?)', sorted((w, n) for w, n in C.items() if len(w) > 1 and (n > 1 or len(C) < 1_000_000))); print(f'{len(C)} different spellings seen in real texts')
     c.executescript('create index i1 on word(w); create index i2 on form(f);'); c.commit(); c.close(); tmp.replace(db); print(f'{db.name}: {n} meanings, {m} word forms, {k} sentences')
 
 
@@ -62,5 +72,5 @@ if __name__ == '__main__':
     J = json.loads(f.read_text(encoding='utf-8')); L = {**J['data'], 'range': J['range']}; folder = ROOT / 'data'; folder.mkdir(exist_ok=True)
     if L.get('kaikki'): name = L['kaikki']; fetch(f'https://kaikki.org/dictionary/{name}/kaikki.org-dictionary-{name}.jsonl'.replace(' ', '%20'), folder / f'{code}.jsonl', '--yes' in sys.argv)
     if L.get('tatoeba'): t = L['tatoeba']; fetch(f'https://downloads.tatoeba.org/exports/per_language/{t}/{t}_sentences.tsv.bz2', folder / f'{code}_sentences.tsv.bz2', '--yes' in sys.argv)
-    for w in L.get('wikis', []): fetch(f'https://dumps.wikimedia.org/{w}/latest/{w}-latest-pages-articles.xml.bz2', folder / f'{code}_wiki_{w}.xml.bz2', '--yes' in sys.argv)
+    for w in L.get('wikis', []): fetch(f'https://dumps.wikimedia.org/{w}/latest/{w}-latest-pages-articles.xml.bz2', folder / f'{code}_wiki_{w}.xml.bz2', '--yes' in sys.argv, L.get('first_mb', {}).get(w, 0))
     build(code, L, folder)

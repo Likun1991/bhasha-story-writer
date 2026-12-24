@@ -1,0 +1,20 @@
+{
+  "name": "bhasha",
+  "interface": {
+    "displayName": "Bhasha Story Writer"
+  },
+  "plugins": [
+    {
+      "name": "bhasha-story-writer",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

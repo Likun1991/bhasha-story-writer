@@ -4,11 +4,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools')); sys.dont_write_bytecode = True
-import check_script as C, validate as V
+import build_chat_files as B, check_script as C, validate as V
 
 
 class Tools(unittest.TestCase):
     def test_all_languages_complete(self): self.assertEqual(V.problems(), [])
+    def test_chat_files_are_up_to_date(self): self.assertEqual(B.problems(), [])
+    def test_versions_agree(self): self.assertEqual(*(json.loads((ROOT / f).read_text(encoding='utf-8'))['version'] for f in ('plugin.json', '.claude-plugin/plugin.json')))
+    def test_urdu_sentences(self): self.assertEqual(C.words('کوا آیا۔ پانی اُوپر آیا؟'), ['کوا', 'آیا', 'پانی', 'اوپر', 'آیا']); self.assertFalse(any('LONG' in x for x in C.check('ur', 'کوا اڑ کر آیا اور بیٹھ گیا۔ ' * 6)))
+    def test_bengali_letter_in_assamese(self): self.assertTrue(any('WRONG LETTER' in x and 'কাৰ' in x for x in C.check('as', 'কার পানী।'))); self.assertFalse(any('WRONG' in x for x in C.check('as', 'কাৰ পানী।')))
     def test_full_stop_is_not_part_of_a_word(self): self.assertEqual(C.words('कौआ आया। ପାଣି ଅଛି।'), ['कौआ', 'आया', 'ପାଣି', 'ଅଛି'])
     def test_mixed_respect(self): self.assertTrue(any('MIXED RESPECT' in x for x in C.check('hi', 'तू जा। आप जाइए।'))); self.assertFalse(any('MIXED' in x for x in C.check('hi', 'तुम जाओ। तुम्हारा घर।')))
     def test_bookish_and_voice(self): r = '\n'.join(C.check('hi', 'किन्तु कौआ उड़ गया।')); self.assertIn('किन्तु', r); self.assertIn('कौवा', r)
@@ -20,9 +24,9 @@ class Tools(unittest.TestCase):
         self.assertTrue(C.known(d, 'କାଉକୁ', ['କୁ'])); self.assertFalse(C.known(d, 'କାଉକୁ')); self.assertFalse(C.known(d, 'ଠିକ'))
     def test_new_language(self):
         with tempfile.TemporaryDirectory() as t:
-            shutil.copytree(ROOT / 'tools', Path(t) / 'tools'); shutil.copytree(ROOT / 'languages', Path(t) / 'languages'); run = lambda *a: subprocess.run([sys.executable, '-B', *a], cwd=t, capture_output=True, text=True, encoding='utf-8')
-            self.assertEqual(run('tools/new_language.py', 'mr', 'Marathi', 'मराठी').returncode, 0); L = json.loads((Path(t) / 'languages/mr/language.json').read_text(encoding='utf-8')); self.assertEqual((L['code'], L['name']), ('mr', 'Marathi'))
-            self.assertNotEqual(run('tools/new_language.py', 'mr', 'Marathi', 'मराठी').returncode, 0); self.assertIn('mr: the story is not in its own script', run('tools/validate.py').stdout)
+            shutil.copytree(ROOT / 'tools', Path(t) / 'tools'); shutil.copytree(ROOT / 'languages', Path(t) / 'languages'); [shutil.copytree(ROOT / x, Path(t) / x) for x in ('core', 'skills', 'chat')]; shutil.copy(ROOT / 'LICENSE', t); run = lambda *a: subprocess.run([sys.executable, '-B', *a], cwd=t, capture_output=True, text=True, encoding='utf-8')
+            self.assertEqual(run('tools/new_language.py', 'kok', 'Konkani', 'कोंकणी').returncode, 0); L = json.loads((Path(t) / 'languages/kok/language.json').read_text(encoding='utf-8')); self.assertEqual((L['code'], L['name']), ('kok', 'Konkani'))
+            self.assertNotEqual(run('tools/new_language.py', 'kok', 'Konkani', 'कोंकणी').returncode, 0); self.assertIn('kok: the story is not in its own script', run('tools/validate.py').stdout)
     def test_checked_needs_a_name(self):
         with tempfile.TemporaryDirectory() as t:
             shutil.copytree(ROOT / 'languages', Path(t) / 'languages'); f = Path(t) / 'languages/or/language.json'; L = json.loads(f.read_text(encoding='utf-8')); L['status'] = 'checked'; f.write_text(json.dumps(L), encoding='utf-8')

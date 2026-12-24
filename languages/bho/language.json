@@ -1,0 +1,63 @@
+{
+ "code": "bho",
+ "name": "Bhojpuri",
+ "own_name": "भोजपुरी",
+ "script": "Devanagari",
+ "range": [
+  "0900",
+  "097F"
+ ],
+ "wpm": 140,
+ "wpm_from": "estimate: measure your own narrator",
+ "voxcpm2": false,
+ "data": {
+  "kaikki": "",
+  "tatoeba": "bho",
+  "wikis": [
+   "bhwiki"
+  ]
+ },
+ "levels": {
+  "low": [
+   "तें",
+   "तोर",
+   "तोरा"
+  ],
+  "middle": [
+   "तू",
+   "तोहार",
+   "तोहरा"
+  ],
+  "high": [
+   "रउआ",
+   "रउरा",
+   "राउर"
+  ]
+ },
+ "bookish": {
+  "किन्तु": "बाकिर",
+  "परन्तु": "बाकिर",
+  "लेकिन": "बाकिर",
+  "जल": "पानी",
+  "अत्यन्त": "बहुते",
+  "शीघ्र": "जल्दी",
+  "तथा": "आ",
+  "एवं": "आ"
+ },
+ "voice": {},
+ "status": "not checked",
+ "checked_by": [],
+ "version": "0.3",
+ "endings": [
+  "वा",
+  "या",
+  "न",
+  "के",
+  "में",
+  "से",
+  "पर",
+  "ो",
+  "े",
+  "हूँ"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "code": "as",
+ "name": "Assamese",
+ "own_name": "অসমীয়া",
+ "script": "Assamese",
+ "range": [
+  "0980",
+  "09FF"
+ ],
+ "wpm": 130,
+ "wpm_from": "estimate: measure your own narrator",
+ "voxcpm2": false,
+ "data": {
+  "kaikki": "Assamese",
+  "tatoeba": "asm",
+  "wikis": [
+   "aswiktionary",
+   "aswikisource",
+   "aswiki"
+  ]
+ },
+ "levels": {
+  "low": [
+   "তই",
+   "তোৰ",
+   "তোক"
+  ],
+  "middle": [
+   "তুমি",
+   "তোমাৰ",
+   "তোমাক"
+  ],
+  "high": [
+   "আপুনি",
+   "আপোনাৰ",
+   "আপোনাক"
+  ]
+ },
+ "bookish": {
+  "জল": "পানী",
+  "অত্যন্ত": "বৰ",
+  "শীঘ্ৰে": "সোনকালে",
+  "এবং": "আৰু",
+  "বৃক্ষ": "গছ"
+ },
+ "voice": {},
+ "status": "not checked",
+ "checked_by": [],
+ "version": "0.3",
+ "endings": [
+  "টোৱে",
+  "টোক",
+  "টোৰ",
+  "টোত",
+  "টো",
+  "জনী",
+  "খন",
+  "বোৰ",
+  "ৰ",
+  "ক",
+  "ত",
+  "ে",
+  "ৱে",
+  "লৈ",
+  "লে",
+  "ও",
+  "েই",
+  "ই",
+  "ৰে",
+  "েৰে"
+ ],
+ "letters": {
+  "র": "ৰ"
+ }
+}

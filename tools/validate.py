@@ -1,6 +1,7 @@
 """Checks that every language folder is complete and honest.   python tools/validate.py"""
 import json, re, sys
 from pathlib import Path
+import build_chat_files
 
 ROOT = Path(__file__).resolve().parent.parent
 HEAD = ['## 1.', '## 2.', '## 3.', '## 4.', '## 5.', '## 6.', '## 7.', '## 8.']
@@ -27,4 +28,4 @@ def problems():
 
 if __name__ == '__main__':
     if hasattr(sys.stdout, 'reconfigure'): sys.stdout.reconfigure(encoding='utf-8', errors='replace')
-    P = problems(); print('\n'.join(P) or 'all languages are complete'); sys.exit(bool(P))
+    P = problems() + build_chat_files.problems(); print('\n'.join(P) or 'all languages are complete, and the chat files are up to date'); sys.exit(bool(P))

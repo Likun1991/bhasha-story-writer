@@ -6,7 +6,7 @@ You do not need to know programming. You need to speak the language at home.
 
 1. Read `languages/CODE/story.md` **aloud**. Mark every place where you would say it differently.
 2. Read the guide. Is a word old-fashioned, rude, or from another region? Is a proverb wrong or explained wrongly?
-3. Send your notes with a GitHub issue ("Language check"), or change the file and open a pull request.
+3. Send your notes with a GitHub issue ("Language check"), or change the file, run `python tools/build_chat_files.py`, and open a pull request.
 
 A language becomes "checked" when two native speakers have read both files and their corrections are in. Then set `"status": "checked"` in `language.json`, add the names they want to show to `checked_by`, and change the status line in the guide.
 
@@ -16,7 +16,7 @@ A language becomes "checked" when two native speakers have read both files and t
 2. Fill `language.json`: letters of the script, respect words, bookish words.
 3. Write the guide and tell the crow story fresh. Do not translate.
 4. `python tools/get_data.py CODE`, then `python tools/check_script.py CODE languages/CODE/story.md`
-5. `python tools/validate.py`
+5. `python tools/build_chat_files.py`, then `python tools/validate.py`
 
 ## Rules
 

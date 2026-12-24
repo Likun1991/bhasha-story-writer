@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bhasha-story-writer",
+  "version": "0.3.0",
+  "description": "Natural story and video scripts in Indian languages and English",
+  "author": {
+    "name": "bhasha-story-writer contributors"
+  },
+  "repository": "https://github.com/Likun1991/bhasha-story-writer",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Bhasha Story Writer",
+        "shortDescription": "Natural story and video scripts in Indian languages",
+        "developerName": "bhasha-story-writer contributors",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Use Bhasha Story Writer to write a 60-second folk tale about a clever goat in Odia and Hindi."
+        ]
+      }
+    }
+  }
+}

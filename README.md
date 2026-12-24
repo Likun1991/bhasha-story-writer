@@ -2,7 +2,7 @@
 
 Short story and video scripts written **naturally in each language**, not translated. Made for folk tales, Shorts, Reels and narration.
 
-It is a set of small language guides, a skill for Claude and other AI agents, and a few tools to check a script. *Bhasha* means "language".
+It is a set of small language guides, a skill that works in **Claude and ChatGPT**, and a few tools to check a script. *Bhasha* means "language".
 
 ## Languages
 
@@ -13,12 +13,40 @@ It is a set of small language guides, a skill for Claude and other AI agents, an
 | Bengali বাংলা | [guide](languages/bn/guide.md) | [story](languages/bn/story.md) | not yet |
 | Odia ଓଡ଼ିଆ | [guide](languages/or/guide.md) | [story](languages/or/story.md) | not yet |
 | Tamil தமிழ் | [guide](languages/ta/guide.md) | [story](languages/ta/story.md) | not yet |
+| Marathi मराठी | [guide](languages/mr/guide.md) | [story](languages/mr/story.md) | not yet |
+| Telugu తెలుగు | [guide](languages/te/guide.md) | [story](languages/te/story.md) | not yet |
+| Gujarati ગુજરાતી | [guide](languages/gu/guide.md) | [story](languages/gu/story.md) | not yet |
+| Punjabi ਪੰਜਾਬੀ | [guide](languages/pa/guide.md) | [story](languages/pa/story.md) | not yet |
+| Malayalam മലയാളം | [guide](languages/ml/guide.md) | [story](languages/ml/story.md) | not yet |
+| Kannada ಕನ್ನಡ | [guide](languages/kn/guide.md) | [story](languages/kn/story.md) | not yet |
+| Assamese অসমীয়া | [guide](languages/as/guide.md) | [story](languages/as/story.md) | not yet |
+| Urdu اردو | [guide](languages/ur/guide.md) | [story](languages/ur/story.md) | not yet |
+| Nepali नेपाली | [guide](languages/ne/guide.md) | [story](languages/ne/story.md) | not yet |
+| Maithili मैथिली | [guide](languages/mai/guide.md) | [story](languages/mai/story.md) | not yet |
+| Bhojpuri भोजपुरी | [guide](languages/bho/guide.md) | [story](languages/bho/story.md) | not yet |
 
-**These guides were written with AI help.** Words and proverbs were compared with free dictionaries and old books, but only a native speaker can say if a story sounds right. Please check before you publish a script. Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md). Next languages: [LANGUAGES.md](LANGUAGES.md).
+**These guides were written with AI help.** Words and proverbs were compared with free dictionaries and old books, but only a native speaker can say if a story sounds right. Maithili and Bhojpuri are the least certain, because there is no free dictionary for them. Please check before you publish a script. Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md). Next languages: [LANGUAGES.md](LANGUAGES.md).
 
 Each guide has: spoken words instead of bookish ones, respect words, common grammar mistakes, story openings, humour, proverbs with their source, endings, and spelling for a narrator voice.
 
-All five stories are the same tale, a crow and a pot, so you can compare how each language tells it.
+All sixteen stories are the same tale, a crow and a pot, so you can compare how each language tells it.
+
+## Use it in the browser (ChatGPT or Claude, no programming)
+
+Upload one file, [bhasha-guides.md](chat/bhasha-guides.md), to a ChatGPT or Claude project and paste a short instruction. The steps are in [chat/README.md](chat/README.md).
+
+## Use it with ChatGPT and Codex
+
+With the Codex command line tool:
+
+```
+codex plugin marketplace add Likun1991/bhasha-story-writer
+codex plugin add bhasha-story-writer@bhasha
+```
+
+Then ask: *"Use bhasha-story-writer to write a 60-second folk tale about a clever goat in Odia and Hindi."* Name the skill in your question, because Codex picks skills by name.
+
+Or open this repo's folder in Codex: it reads [AGENTS.md](AGENTS.md) by itself.
 
 ## Use it with Claude Code
 
@@ -42,11 +70,12 @@ python tools/get_data.py or                                free word data for Od
 python tools/lookup.py or ମାଠିଆ                            is this a real word?
 python tools/lookup.py hi --english pot                    find a word by its English meaning
 python tools/check_script.py or script.txt --seconds 60    length, long sentences, mixed respect, bookish words, unknown words
-python tools/new_language.py mr Marathi मराठी              start a new language
+python tools/new_language.py kok Konkani कोंकणी            start a new language
 python tools/validate.py                                   is every language folder complete?
+python tools/build_chat_files.py                           make the files in chat/ again after a change
 ```
 
-Downloads: Odia about 70 MB, Bengali 40, Tamil 130, Hindi 170. For English only example sentences are used, because its dictionary is 3.4 GB.
+Downloads in MB: Bengali 40, Odia 70, Punjabi 75, Gujarati 90, Malayalam 95, Marathi 100, Tamil 130, Hindi 170, Telugu 205, Kannada 110, Assamese 160, Urdu 125, Nepali 80, Maithili 15, Bhojpuri 20. For English only example sentences are used, because its dictionary is 3.4 GB.
 
 ## What it cannot do
 

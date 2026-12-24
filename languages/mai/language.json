@@ -1,0 +1,61 @@
+{
+ "code": "mai",
+ "name": "Maithili",
+ "own_name": "मैथिली",
+ "script": "Devanagari",
+ "range": [
+  "0900",
+  "097F"
+ ],
+ "wpm": 130,
+ "wpm_from": "estimate: measure your own narrator",
+ "voxcpm2": false,
+ "data": {
+  "kaikki": "",
+  "tatoeba": "mai",
+  "wikis": [
+   "maiwiki"
+  ]
+ },
+ "levels": {
+  "low": [
+   "तूँ",
+   "तोँ",
+   "तोहर",
+   "तोरा"
+  ],
+  "high": [
+   "अहाँ",
+   "अहाँक",
+   "अहाँकेँ"
+  ],
+  "highest": [
+   "अपने",
+   "अपनेक"
+  ]
+ },
+ "bookish": {
+  "किन्तु": "मुदा",
+  "परन्तु": "मुदा",
+  "जल": "पानि",
+  "अत्यन्त": "बड़, बड्ड",
+  "शीघ्र": "जल्दी, झट दऽ",
+  "तथा": "आ",
+  "एवं": "आ"
+ },
+ "voice": {},
+ "status": "not checked",
+ "checked_by": [],
+ "version": "0.3",
+ "endings": [
+  "केँ",
+  "क",
+  "मे",
+  "सँ",
+  "पर",
+  "ए",
+  "ओ",
+  "हि",
+  "क‍ेँ"
+ ]
+}

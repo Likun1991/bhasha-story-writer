@@ -6,7 +6,7 @@ No dictionary or text collection is stored in this repo. `tools/get_data.py` dow
 |---|---|---|
 | [Wiktionary](https://en.wiktionary.org/wiki/Wiktionary:Copyrights), prepared by [kaikki.org](https://kaikki.org/dictionary/) | CC BY-SA 4.0 and GFDL | word lookup; proverbs named in the guides |
 | [Tatoeba](https://tatoeba.org/en/downloads) | CC BY 2.0 FR (some CC0) | example sentences |
-| Wikipedia, Wiktionary, Wikisource and Wikiquote in each language | CC BY-SA 4.0; old books on Wikisource are public domain | which spellings people really use; proverbs; how old tales begin and end |
+| Wikipedia, Wiktionary, Wikisource, Wikibooks and Wikiquote in each language | CC BY-SA 4.0; old books on Wikisource are public domain | which spellings people really use; proverbs; how old tales begin and end |
 
 If you share data made from these, keep the credit and the same licence.
 

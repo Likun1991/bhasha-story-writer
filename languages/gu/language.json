@@ -1,0 +1,72 @@
+{
+ "code": "gu",
+ "name": "Gujarati",
+ "own_name": "ગુજરાતી",
+ "script": "Gujarati",
+ "range": [
+  "0A80",
+  "0AFF"
+ ],
+ "wpm": 135,
+ "wpm_from": "estimate: measure your own narrator",
+ "voxcpm2": false,
+ "data": {
+  "kaikki": "Gujarati",
+  "tatoeba": "guj",
+  "wikis": [
+   "guwiktionary",
+   "guwikisource",
+   "guwiki"
+  ]
+ },
+ "levels": {
+  "low": [
+   "તું",
+   "તને",
+   "તારું",
+   "તારો",
+   "તારી"
+  ],
+  "middle": [
+   "તમે",
+   "તમને",
+   "તમારું",
+   "તમારો",
+   "તમારી"
+  ],
+  "high": [
+   "આપ",
+   "આપને",
+   "આપનું"
+  ]
+ },
+ "bookish": {
+  "જળ": "પાણી",
+  "પરંતુ": "પણ",
+  "કિન્તુ": "પણ",
+  "અત્યંત": "બહુ",
+  "શીઘ્ર": "જલદી",
+  "તથા": "અને",
+  "એવં": "અને",
+  "તેણે": "એણે"
+ },
+ "voice": {},
+ "status": "not checked",
+ "checked_by": [],
+ "version": "0.2",
+ "endings": [
+  "માંથી",
+  "માં",
+  "ને",
+  "નો",
+  "ની",
+  "નું",
+  "ના",
+  "થી",
+  "એ",
+  "ઓ",
+  "ે",
+  "ય",
+  "જ"
+ ]
+}

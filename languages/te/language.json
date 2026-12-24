@@ -1,0 +1,65 @@
+{
+ "code": "te",
+ "name": "Telugu",
+ "own_name": "తెలుగు",
+ "script": "Telugu",
+ "range": [
+  "0C00",
+  "0C7F"
+ ],
+ "wpm": 105,
+ "wpm_from": "estimate: measure your own narrator",
+ "voxcpm2": false,
+ "data": {
+  "kaikki": "Telugu",
+  "tatoeba": "tel",
+  "wikis": [
+   "tewiktionary",
+   "tewikisource"
+  ]
+ },
+ "levels": {
+  "low": [
+   "నువ్వు",
+   "నీకు",
+   "నిన్ను",
+   "నీ"
+  ],
+  "high": [
+   "మీరు",
+   "మీకు",
+   "మిమ్మల్ని",
+   "మీ"
+  ]
+ },
+ "bookish": {
+  "జలము": "నీళ్ళు",
+  "జలం": "నీళ్ళు",
+  "మరియు": "(leave it out, or lengthen the last vowels)",
+  "వాయసము": "కాకి",
+  "మిక్కిలి": "చాలా",
+  "యొక్క": "(leave it out)",
+  "శీఘ్రముగా": "త్వరగా"
+ },
+ "voice": {},
+ "status": "not checked",
+ "checked_by": [],
+ "version": "0.2",
+ "endings": [
+  "ని",
+  "ను",
+  "కి",
+  "కు",
+  "లో",
+  "తో",
+  "లు",
+  "లని",
+  "లను",
+  "ల",
+  "కే",
+  "నే",
+  "దాకా",
+  "గా",
+  "నుంచి"
+ ]
+}
